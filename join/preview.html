@@ -899,6 +899,45 @@ body{padding-bottom:84px}
 .g-card small{display:block;color:var(--muted);font-size:12px}
 .g-link{display:block;text-align:center;margin-top:12px;font-size:13.5px;color:var(--purple);font-weight:700}
 @media(max-width:820px){.g-grid{grid-template-columns:1fr}}
+.hero h1 span.grad.big{font-size:.74em}
+.hero-video{width:100%;max-width:520px;margin:0 auto}
+.hv-label{font-size:11.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--purple);margin-bottom:8px;text-align:center}
+.hv-frame{position:relative;aspect-ratio:16/10;border-radius:20px;overflow:hidden;cursor:pointer;background:radial-gradient(circle at 75% 20%,rgba(243,201,105,.22),transparent 45%),linear-gradient(160deg,#23133D,#4A0D80);border:1px solid rgba(243,201,105,.4);box-shadow:0 18px 44px rgba(35,19,61,.28);display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;padding:18px}
+.hv-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.hv-split{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;width:100%;max-width:400px;text-align:center}
+.hv-split div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:10px 6px}
+.hv-split div:last-child{background:rgba(243,201,105,.16);border-color:rgba(243,201,105,.55)}
+.hv-split b{display:block;font:700 36px/1 Georgia,serif;color:#F3C969}
+.hv-split div:first-child b{color:#F2B8C6}
+.hv-split span{font-size:12px;color:#E6DAF5}
+.hv-split em{font-style:normal;font-weight:800;color:#C4B5FD;font-size:13px}
+.hv-note{font-size:11px;color:#BFAEDB;margin-top:6px}
+.hv-play{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#F3C969,#C9971F);color:#2D1B4E;display:grid;place-items:center;font-size:24px;margin:14px 0 8px;box-shadow:0 8px 22px rgba(0,0,0,.35);padding-left:4px}
+.hv-frame:hover .hv-play{transform:scale(1.06)}
+.hv-cap{font-size:13px;color:#F3EAF6;text-align:center;font-weight:600}
+.hv-micro{font-size:13.5px;color:var(--muted);text-align:center;margin:10px 0 0}
+.sim-score{display:inline-flex;align-items:baseline;gap:4px;background:#2D1B4E;color:#F3C969;border-radius:12px;padding:6px 12px;font-weight:800}
+.sim-score b{font:700 26px/1 Georgia,serif}
+.sim-score small{color:#E6DAF5;font-weight:600}
+.wins-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wa-card{background:#EFEAE2;border-radius:16px;padding:14px;border:1px solid #E1D8CA;box-shadow:0 6px 16px rgba(35,19,61,.06)}
+.wa-head{display:flex;align-items:center;gap:8px;font-size:12px;color:#54656F;margin-bottom:8px;font-weight:700}
+.wa-head i{width:26px;height:26px;border-radius:50%;background:#C8BFE0;display:grid;place-items:center;font-style:normal;color:#3B2A54;font-size:12px}
+.wa-bub{background:#fff;border-radius:0 12px 12px 12px;padding:10px 12px;font-size:14px;color:#111B21;line-height:1.5;position:relative}
+.wa-bub b.n{display:block;font-size:12.5px;color:#7B3FB0;margin-bottom:2px}
+.wa-bub time{display:block;text-align:right;font-size:11px;color:#667781;margin-top:4px}
+.wa-bub.me{background:#D9FDD3;border-radius:12px 0 12px 12px;margin:8px 0 0 28px}
+.wa-bub.me b.n{color:#1F7A45}
+.wins-note{text-align:center;font-size:12.5px;color:var(--muted);margin-top:12px}
+@media(max-width:860px){.wins-strip{grid-template-columns:1fr}}
+.price-pill{display:inline-block;background:rgba(243,201,105,.16);border:1px solid rgba(243,201,105,.6);color:#F3C969;border-radius:999px;padding:6px 14px;font-size:11.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:10px}
+.price-anchor{color:#C4B5FD;font-size:15px;margin:2px 0 4px}
+.price-anchor s{opacity:.85}
+.guarantee{max-width:760px;margin:0 auto;background:#FFFCF5;border:2px solid #4A0D80;border-radius:22px;padding:26px 26px 22px;text-align:left;box-shadow:0 12px 30px rgba(35,19,61,.08)}
+.guarantee .kicker{color:#B88214}
+.guarantee h2{text-align:left;margin:4px 0 12px}
+.guarantee p{font-size:15.5px;color:#3B2A54}
+.guarantee .sig{font-weight:700;color:var(--purple);margin:6px 0 0;font-size:14px}
 .gap-ticks{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px;font-size:14.5px}
 .gap-ticks li{display:flex;gap:8px;align-items:flex-start}
 .hero-ai-line{font-weight:800;color:var(--purple);font-size:clamp(15px,1.6vw,18px);margin:0 0 6px;letter-spacing:.2px}
@@ -948,17 +987,17 @@ body{padding-bottom:84px}
       <div class="hero-copy">
       <div class="pill-badge">
         <span class="pill-dot"></span>
-        <span><b>AI Practice Studio</b> · For Healers, Therapists &amp; Coaches</span>
+        <span><b>For Trained Healers, Therapists &amp; Coaches</b> · Not Another Business-Coach Kit</span>
       </div>
 
-      <h1><span class="ai-tag" style="font-size:.38em;padding:5px 12px;vertical-align:.35em">AI</span> Use AI to become the healer your clients stay with.<br><span class="grad">Turn loose ₹1,000 sessions into a ₹25,000+ Signature Program.</span></h1>
+      <h1>Stop Selling Loose ₹1,000 Sessions.<br><span class="grad big">Build a ₹25,000+ Signature Program Your Clients Actually Finish.</span></h1>
 
-      <p class="lead">A ₹499 kit with an AI practice studio for healers, therapists and coaches who already have training. <b>Not another business-coach kit.</b></p>
-      <div class="hero-chips"><span>⏱ <b>About 2 hours</b></span><span>🎯 <b>1 Paid First Session + 1 Signature Program</b></span><span>🤖 <b>AI checks every session</b></span></div>
+      <p class="lead"><span class="ai-tag" style="font-size:12px;padding:3px 8px;vertical-align:2px">AI</span> A 2-hour planning kit + <b>AI Practice Studio</b> built by two counselling psychologists, so your offer is clear and your sessions hold up from Week 1 to Week 12.</p>
+      <div class="hero-chips"><span>⏱ <b>Finish in about 2 hours</b></span><span>🎯 <b>1 Paid First Session + 1 Signature Program</b></span><span>🤖 <b>AI checks every week of your method</b></span></div>
 
       <a class="btn hero-early-cta" href="#checkout" data-checkout>
-        <span>Get the AI Studio + Kit · ₹499 →</span>
-        <small>Instant access · About 2 hours · Works on your phone</small>
+        <span>Unlock the Kit + AI Studio · ₹499 →</span>
+        <small>Instant access · One-time ₹499 + GST · Works on your phone · 7-day clarity guarantee</small>
       </a>
       <div class="hero-rating"><span class="stars">★★★★★</span><span><b>5.0</b> from <b>145</b> Google reviews</span><span><b>500+</b> practitioners trained</span><span><b>IPHM</b>-accredited training provider</span></div>
       <div class="hero-presenter" aria-label="Presented by Pankaj S. Nikam">
@@ -967,16 +1006,16 @@ body{padding-bottom:84px}
       </div>
       <div class="press-strip"><small>As featured in</small><img src="https://img.flexifunnels.com/images/40022/ANInews_20b54_493.jpeg" alt="ANI News" loading="lazy"><img src="https://img.flexifunnels.com/images/40022/theprint_5kxnh_512.png" alt="ThePrint" loading="lazy"><img src="https://img.flexifunnels.com/images/40022/dailyhunt_p1d94_322.jpeg" alt="Dailyhunt" loading="lazy"><img src="https://img.flexifunnels.com/images/40022/GoogleNews_6jspv_577.jpeg" alt="Google News" loading="lazy"></div>
       </div>
-      <div class="ai-hero-card" aria-label="Example of the Signature Studio AI tools">
-        <div class="k">Signature Studio™ · Station 4</div>
-        <div class="sc"><b>51</b><span>/ 100 Signature Depth Score</span></div>
-        <div class="band">A plan, not yet a method</div>
-        <div class="ln"><span>Layers covered: Mind, Emotion, Energy</span><b>20 / 20</b></div>
-        <div class="ln"><span>Layers shown, not just tapped</span><b>1 / 20</b></div>
-        <div class="ln"><span>A named technique every week</span><b>0 / 10</b></div>
-        <div class="ln"><span>A plan for when the pattern returns</span><b>5 / 9</b></div>
-        <div class="chips"><span>AI Supervisor Review</span><span>AI Session Planner</span><span>AI Price Practice</span></div>
-        <div class="ex">Example result. Your score comes from your own program.</div>
+      <div class="hero-video">
+        <div class="hv-label" id="hvLabel">75-second walkthrough · Watch before you buy</div>
+        <div class="hv-frame" id="heroVideo" role="button" tabindex="0" aria-label="Play the Sessions to Signature walkthrough">
+          <!-- INSERT PANKAJ 75-SEC YOUTUBE EMBED: set HERO_VIDEO_ID in the script at the bottom of this page -->
+          <div class="hv-split"><div><b>67</b><span>loose sessions / month</span></div><em>vs</em><div><b>4</b><span>Signature clients / month</span></div></div>
+          <div class="hv-note">Illustrative example: both add up to about ₹1,00,000 a month</div>
+          <div class="hv-play" aria-hidden="true">▶</div>
+          <div class="hv-cap" id="hvCap">"See inside Signature Studio™ in 75 seconds" · Pankaj S. Nikam</div>
+        </div>
+        <p class="hv-micro">No marketing fluff. See the exact 2-offer plan and AI session check you will build today.</p>
       </div>
      </div>
 
@@ -1170,23 +1209,22 @@ body{padding-bottom:84px}
       <div class="sec-head">
         <span class="kicker" style="color:var(--gold-bright)">Interactive Live Preview · Test It Right Now</span>
         <h2>We did not just write you a PDF. We built you Signature Studio™.</h2>
-        <p style="color:#DDD0F0">Your kit unlocks an 8-station AI practice studio. Tap a profile to see the Layer Lens™ run live:</p>
+        <p style="color:#DDD0F0">Your kit unlocks an 8-station AI practice studio. Here is what Station 4, the Layer Lens™, shows before and after:</p>
       </div>
 
       <div class="sim-box">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px">
           <div>
             <span class="kicker" style="color:var(--purple)">Live Station 4 Simulator · The Layer Lens™</span>
-            <h3 id="simTitle" style="margin-top:2px">Ritu · Reiki &amp; EFT Practitioner (12-Week Program)</h3>
+            <h3 id="simTitle" style="margin-top:2px;color:#2D1B4E">Before: Scattered Single Sessions</h3>
           </div>
-          <span style="font-size:12.5px;background:var(--lilac);color:var(--purple);font-weight:800;padding:5px 12px;border-radius:999px" id="simOpenBadge">4 Open Weeks Detected</span>
+          <span class="sim-score"><b id="simScore">51</b><small>/100 Depth Score</small></span>
+          <span style="display:none" id="simOpenBadge"></span>
         </div>
 
         <div class="sim-pills" id="simButtons">
-          <button type="button" class="sim-btn on" data-sim="0">1. Reiki + EFT Healer</button>
-          <button type="button" class="sim-btn" data-sim="1">2. Talk Therapist / Psychologist</button>
-          <button type="button" class="sim-btn" data-sim="2">3. Theta + Tarot Practitioner</button>
-          <button type="button" class="sim-btn" data-sim="3">4. Integrated 3-Layer Signature Plan ✓</button>
+          <button type="button" class="sim-btn on" data-sim="0">Before: Scattered Single Sessions (51/100)</button>
+          <button type="button" class="sim-btn" data-sim="1">After: Integrated 3-Layer Method (92/100) ✓</button>
         </div>
 
         <div class="lrow">
@@ -1205,9 +1243,7 @@ body{padding-bottom:84px}
           <span id="cntN" style="font-weight:700;text-align:right">3 of 12 wks</span>
         </div>
 
-        <div class="sim-verdict" id="simVerdict">
-          <b>What the Layer Lens™ noticed:</b> "Your plan is clear until Week 4, and then it thins out. 4 of 12 weeks are open ('see what comes up'). Your program mostly leaves out the <b>Mind layer</b> (thoughts, beliefs and the story they tell themselves). This is a prompt to review your plan, not a diagnosis or explanation of why a client’s concerns return."
-        </div>
+        <div class="sim-verdict" id="simVerdict"><b>What the Layer Lens™ noticed:</b> "Strong relief in Weeks 1 to 2, then no structured follow-through when the old pattern returns in Week 4."</div>
       </div>
 
       
@@ -1222,8 +1258,9 @@ body{padding-bottom:84px}
 
       <div class="tour-panel" id="tourPanel">
         <h3 id="tourHead" style="color:var(--gold-bright)">Station 1 · Build Your One-Line Answer &amp; Instagram Bio</h3>
-        <p id="tourBody" style="color:#E9D8FD;margin:6px 0 0">As you type who you help, their problem, and the result they want, Station 1 builds your one-line answer live, and with one tap opens your free ChatGPT pre-loaded with your exact answers to give you 3 sharper versions under 25 words plus a ready-to-paste 150-character Instagram bio.</p>
+        <p id="tourBody" style="color:#E9D8FD;margin:6px 0 0">Type who you help and the result they want. Station 1 builds your one-line answer, then AI gives you 3 sharper versions and an Instagram bio.</p>
       </div>
+      <div class="mid-cta"><a class="btn gold" href="#checkout" data-checkout><span>Run My Practice Through Layer Lens™ · ₹499 →</span><small style="color:#FFFBEB">Instant access to all 8 Studio stations</small></a></div>
     </div>
   </section>
 
@@ -1489,6 +1526,30 @@ body{padding-bottom:84px}
   </section>
 
   <!-- VALUE STACK & CHECKOUT SECTION -->
+  <!-- SECTION: RAW PRACTITIONER NOTES -->
+  <section id="wins">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Unedited Practitioner Notes</span>
+        <h2>What happens when the program is clear</h2>
+        <p style="color:var(--muted)">Real messages from the #wins channel of practitioners we mentor. Excerpts, lightly trimmed.</p>
+      </div>
+      <!-- DROP PILOT WHATSAPP SCREENSHOT 1, 2, 3 HERE (replace a .wa-card with an <img> when kit-buyer screenshots are exported) -->
+      <div class="wins-strip">
+        <div class="wa-card"><div class="wa-head"><i>S</i>#wins · Sukanya Vivek</div>
+          <div class="wa-bub"><b class="n">Sukanya Vivek</b>Just before we had today's orientation session one client has booked the sessions for 12 weeks at Rs 30000... thank you for this beautiful framework which makes it very easy to follow.<time>21:50</time></div>
+          <div class="wa-bub me"><b class="n">Pankaj S Nikam</b>Yay!!!!! This feels like my win<time>22:00</time></div></div>
+        <div class="wa-card"><div class="wa-head"><i>S</i>#wins · Shilpaa Chogle</div>
+          <div class="wa-bub"><b class="n">Shilpaa Chogle</b>The mother of my client has now booked my sessions package for herself after seeing the videos. It was so effortless that she immediately agreed to pay 37,500 for 12 sessions.<time>11:51</time></div>
+          <div class="wa-bub me"><b class="n">Pankaj S Nikam</b>See the power of being visible.<time>11:56</time></div></div>
+        <div class="wa-card"><div class="wa-head"><i>S</i>#wins · Soma</div>
+          <div class="wa-bub"><b class="n">Soma</b>My today's session with the client went off very well... She was so happy, she signed up for 5 session together. Thank you Pankaj and Dr Amaey for your guidance.<time>7:26 PM</time></div>
+          <div class="wa-bub me"><b class="n">Pankaj S Nikam</b>Wonderfull. Congratulations<time>7:27 PM</time></div></div>
+      </div>
+      <p class="wins-note">Shared by NQH™ practitioners in our mentoring community. Individual results vary with effort and practice.</p>
+    </div>
+  </section>
+
   <section class="alt" id="checkout">
     <div class="wrap-sm">
       <div class="sec-head">
@@ -1507,15 +1568,16 @@ body{padding-bottom:84px}
           <tr><td><b>3. My Signature Practice Plan &amp; Client One-Pager Templates</b> (Editable Google Docs)</td><td class="v">₹1,999</td></tr>
           <tr><td><b>4. The Session Math Calculator</b> (Google Sheet with Client Overlap &amp; Meta Ads Self-Liquidation Check)</td><td class="v">₹999</td></tr>
           <tr><td><b>5. AI Copilot: 8 Expert Prompts Written for Healers</b> (AI Supervisor Review, AI Session Planner, AI Price Practice and more · works with free ChatGPT, Claude &amp; Gemini)</td><td class="v">₹1,499</td></tr>
-          <tr><td><b>6. Practitioner WhatsApp Community + Free 45-Min Readiness Call Invitation</b></td><td class="v">₹499</td></tr>
+          <tr><td><b>6. Practitioner WhatsApp Community + Free 45-Min Readiness Call Invitation</b><br><small style="color:var(--muted)">Included while current Readiness Call mentor slots are open.</small></td><td class="v">₹499</td></tr>
           <tr class="tot"><td>Total Kit Value</td><td class="v">₹11,994</td></tr>
         </tbody>
       </table>
 
       <div class="card dark" style="text-align:center;padding:32px 24px;margin-top:22px;border:2px solid var(--gold-bright)">
-        <span class="kicker" style="color:var(--gold-bright)">Instant Access · One-Time Payment</span>
-        <h2 style="font-size:38px;margin:8px 0 8px;color:#fff">Today: ₹499</h2>
-        <p style="color:#E2D4F0;max-width:560px;margin:0 auto 18px;font-size:15.5px">Less than one undercharged session, for tools you will use all year.</p>
+        <span class="price-pill">Introductory pilot cohort · Price moves to ₹999 after pilot</span>
+        <p class="price-anchor"><s>Total Kit Value: ₹11,994</s> &nbsp;|&nbsp; <s>Regular Price: ₹999</s></p>
+        <h2 style="font-size:42px;margin:4px 0 4px;color:#fff">Today: ₹499</h2>
+        <p style="color:#E2D4F0;max-width:560px;margin:0 auto 18px;font-size:14.5px">+ GST · One-time payment · Instant access</p>
         <div class="mini-quote" style="font-style:normal">From ₹500 sessions to a ₹33,000 package client, once she structured her program and practised her price.<b>Shamta · NQH™ Practitioner</b></div>
         <a class="btn gold" href="#checkout" data-checkout>
           <span>Unlock From Sessions to Signature™ · ₹499 →</span>
@@ -1523,6 +1585,19 @@ body{padding-bottom:84px}
         </a>
         <div class="risk-row"><span>★★★★★ 5.0 from 145 Google reviews</span><span>⚡ Instant access</span><span>🔁 Keep everything you build</span></div>
         <small style="color:#C4B5FD;display:block;margin-top:12px">🔒 100% Secure Checkout · UPI, GPay, PhonePe, Cards &amp; NetBanking</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- RISK REVERSAL -->
+  <section style="padding-top:40px;padding-bottom:40px">
+    <div class="wrap">
+      <div class="guarantee">
+        <span class="kicker">Zero-Risk Promise</span>
+        <h2>The 7-Day Clarity Guarantee</h2>
+        <p>Most healers have already spent thousands on generic business courses that did not fit how healing work actually happens. We do not want this to be another unused PDF on your phone.</p>
+        <p>Go through all 5 short modules and run your practice through Signature Studio™. If you do not walk away with a clear Paid First Session, a structured 6 to 12 week Signature Program and a calmer way to state your fee, email <b>support@miindtraa.com</b> within 7 days of purchase and we will refund your full ₹499. No awkward hoops.</p>
+        <p class="sig">Pankaj S. Nikam, Counselling Psychologist · Co-founder, Miindtraa</p>
       </div>
     </div>
   </section>
@@ -1649,36 +1724,20 @@ body{padding-bottom:84px}
   // 3. Interactive Layer Lens Simulator
   var SIMS = [
     {
-      title: 'Ritu · Reiki & EFT Practitioner (12-Week Program)',
-      badge: '4 Open Weeks Detected',
-      m: [0,0,0,0,0,0,0,0,0,1,0,1],
-      e: [0,1,1,0,0,1,0,0,0,1,0,0],
-      n: [1,0,0,1,0,0,1,0,0,0,0,0],
-      verdict: '<b>What the Layer Lens™ noticed:</b> "Your plan is clear until Week 4, and then it thins out. 4 of 12 weeks are open (’see what comes up’). Your program mostly leaves out the <b>Mind layer</b> (2 of 12 weeks). This is a prompt to review your plan, not a diagnosis or explanation of why a client’s concerns return."'
+      title: 'Before: Scattered Single Sessions',
+      score: 51,
+      m: [1,0,1,0,0,0,0,0,0,0,0,0],
+      e: [1,1,1,0,0,0,0,0,0,0,0,0],
+      n: [1,1,0,0,0,0,0,0,0,0,0,0],
+      verdict: '<b>What the Layer Lens™ noticed:</b> "Strong relief in Weeks 1 to 2, then no structured follow-through when the old pattern returns in Week 4."'
     },
     {
-      title: 'Ananya · Talk Therapist & Counsellor (12-Week Program)',
-      badge: 'Emotion & Energy Gaps Detected',
-      m: [1,1,1,1,0,1,1,0,1,1,0,1],
-      e: [0,1,0,0,0,1,0,0,0,0,0,0],
-      n: [0,0,0,0,0,0,0,0,0,0,0,0],
-      verdict: '<b>What the Layer Lens™ noticed:</b> "Most of your work sits in the <b>Mind layer</b> (9 of 12 weeks), while the <b>Energy & nervous system layer</b> is 0 of 12 weeks. This chart reflects how the sample activities were tagged. It does not assess the quality of therapy or whether energy work is needed."'
-    },
-    {
-      title: 'Kabir · ThetaHealing & Tarot Practitioner (12-Week Program)',
-      badge: '5 Open Weeks After Week 4',
-      m: [1,1,1,0,0,0,1,0,0,0,0,1],
-      e: [0,1,0,1,0,0,0,0,0,1,0,0],
-      n: [1,0,0,1,0,0,0,0,0,0,0,0],
-      verdict: '<b>What the Layer Lens™ noticed:</b> "Your plan is clear until Week 4, and then 5 weeks are open. When a client asks what happens in Months 2 and 3, it is hard to explain, and that is where the price hesitation and discounting start."'
-    },
-    {
-      title: 'Integrated 3-Layer Signature Program (Built With NQH™ Structure)',
-      badge: '✓ 0 Open Weeks · Full 3-Layer Coverage',
-      m: [1,0,1,1,1,0,1,1,1,1,1,1],
-      e: [1,1,1,0,1,1,1,1,0,1,1,1],
-      n: [1,1,0,1,1,1,0,1,1,1,1,1],
-      verdict: '<b>What the Layer Lens™ noticed:</b> "Each week in this illustrative plan has a stated purpose across the three planning layers. Before selling a program, check that it fits your competencies, clients, and ethical scope. Coverage bars do not establish clinical effectiveness."'
+      title: 'After: Integrated 3-Layer Method',
+      score: 92,
+      m: [1,1,1,1,1,1,1,1,1,1,1,1],
+      e: [1,1,1,1,1,1,1,1,1,1,1,1],
+      n: [1,1,1,1,1,1,1,1,1,1,1,1],
+      verdict: '<b>What the Layer Lens™ noticed:</b> "Every week works on mind, emotion and energy, with a named technique each week and a plan for the week the pattern returns." <span style="opacity:.8">Illustrative example.</span>'
     }
   ];
 
@@ -1695,7 +1754,7 @@ body{padding-bottom:84px}
   function setSim(idx){
     var s = SIMS[idx] || SIMS[0];
     document.getElementById('simTitle').textContent = s.title;
-    document.getElementById('simOpenBadge').textContent = s.badge;
+    document.getElementById('simScore').textContent = s.score;
     renderBars('barsM', s.m);
     renderBars('barsE', s.e);
     renderBars('barsN', s.n);
@@ -1775,6 +1834,28 @@ body{padding-bottom:84px}
     updateCalc();
   }
 
+})();
+</script>
+
+<script>
+/* Hero walkthrough video: paste the YouTube ID of Pankaj's 75-second walkthrough here. */
+(function(){
+  var HERO_VIDEO_ID='';
+  var f=document.getElementById('heroVideo'); if(!f) return;
+  if(!HERO_VIDEO_ID){
+    document.getElementById('hvLabel').textContent='Walkthrough · See inside before you buy';
+    document.getElementById('hvCap').textContent='See inside Signature Studio™ · Pankaj S. Nikam';
+  }
+  function go(){
+    if(HERO_VIDEO_ID){
+      f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+HERO_VIDEO_ID+'?autoplay=1&rel=0&playsinline=1" title="Sessions to Signature walkthrough" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+      f.style.cursor='default'; f.onclick=null;
+    } else {
+      var t=document.getElementById('studio-demo'); if(t) t.scrollIntoView({behavior:'smooth'});
+    }
+  }
+  f.addEventListener('click',go);
+  f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
 })();
 </script>
 </body>
