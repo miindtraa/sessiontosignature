@@ -772,6 +772,9 @@ details p { margin: 10px 0 0; color: #463E52; font-size: 15.5px; }
 
 /* Sticky Bottom Bar */
 .sticky-bar {
+  transform: translateY(110%);
+  opacity: 0;
+  transition: transform .35s ease, opacity .35s ease;
   position: fixed;
   bottom: 0;
   left: 0;
@@ -783,6 +786,7 @@ details p { margin: 10px 0 0; color: #463E52; font-size: 15.5px; }
   border-top: 1px solid rgba(243, 201, 105, 0.35);
   backdrop-filter: blur(10px);
 }
+.sticky-bar.show { transform: none; opacity: 1; }
 .sticky-bar .wrap {
   display: flex;
   justify-content: space-between;
@@ -938,6 +942,8 @@ body{padding-bottom:84px}
 .guarantee h2{text-align:left;margin:4px 0 12px}
 .guarantee p{font-size:15.5px;color:#3B2A54}
 .guarantee .sig{font-weight:700;color:var(--purple);margin:6px 0 0;font-size:14px}
+footer{padding-bottom:96px}
+.foot-legal{font-size:12.5px;margin-top:6px}
 .gap-ticks{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px;font-size:14.5px}
 .gap-ticks li{display:flex;gap:8px;align-items:flex-start}
 .hero-ai-line{font-weight:800;color:var(--purple);font-size:clamp(15px,1.6vw,18px);margin:0 0 6px;letter-spacing:.2px}
@@ -992,7 +998,7 @@ body{padding-bottom:84px}
 
       <h1>Stop Selling Loose ₹1,000 Sessions.<br><span class="grad big">Build a ₹25,000+ Signature Program Your Clients Actually Finish.</span></h1>
 
-      <p class="lead"><span class="ai-tag" style="font-size:12px;padding:3px 8px;vertical-align:2px">AI</span> A 2-hour planning kit + <b>AI Practice Studio</b> built by two counselling psychologists, so your offer is clear and your sessions hold up from Week 1 to Week 12.</p>
+      <p class="lead">A 2-hour planning kit + <b>AI Practice Studio</b> built by two counselling psychologists, so your offer is clear and your sessions hold up from Week 1 to Week 12.</p>
       <div class="hero-chips"><span>⏱ <b>Finish in about 2 hours</b></span><span>🎯 <b>1 Paid First Session + 1 Signature Program</b></span><span>🤖 <b>AI checks every week of your method</b></span></div>
 
       <a class="btn hero-early-cta" href="#checkout" data-checkout>
@@ -1258,7 +1264,7 @@ body{padding-bottom:84px}
 
       <div class="tour-panel" id="tourPanel">
         <h3 id="tourHead" style="color:var(--gold-bright)">Station 1 · Build Your One-Line Answer &amp; Instagram Bio</h3>
-        <p id="tourBody" style="color:#E9D8FD;margin:6px 0 0">Type who you help and the result they want. Station 1 builds your one-line answer, then AI gives you 3 sharper versions and an Instagram bio.</p>
+        <p id="tourBody" style="color:#E9D8FD;margin:6px 0 0">Inside Station 1, you enter who you help and the result they want, and the Studio builds your modality-free one-line answer and IG bio.</p>
       </div>
       <div class="mid-cta"><a class="btn gold" href="#checkout" data-checkout><span>Run My Practice Through Layer Lens™ · ₹499 →</span><small style="color:#FFFBEB">Instant access to all 8 Studio stations</small></a></div>
     </div>
@@ -1470,7 +1476,7 @@ body{padding-bottom:84px}
             <span class="kicker" style="color:var(--gold-bright)">Meet Your Mentors · Miindtraa School of Healing &amp; Training</span>
             <h2 style="font-size:26px;margin:6px 0 10px;color:#fff">Built by two Counselling Psychologists who lived the 35-modality struggle first.</h2>
             <p style="color:#E2D4F0;font-size:15px">Two counselling psychologists with 35+ modalities between them, who spent 5 years building one system that holds it all together.</p>
-            <p style="color:#E2D4F0;font-size:15px;margin:0"><i>"For years, at the end of a session, I would say 'Arrey ruko, ek baar rate ke baare mein baat karte hain' and give a discount before the client even asked. From Sessions to Signature™ is the exact 2-offer foundation we now build first with every practitioner we mentor."</i> <b>Pankaj S. Nikam</b></p>
+            <p style="color:#E2D4F0;font-size:15px;margin:0"><i>"For years, at the end of a session, I would say 'Arrey ruko, ek baar rate ke baare mein baat karte hain' and give a discount before the client even asked. From Sessions to Signature™ is the exact 2-offer foundation we now build first with every practitioner we mentor."</i><br><b style="display:inline-block;margin-top:8px">· Pankaj S. Nikam</b></p>
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center">
             <div style="background:rgba(255,255,255,0.08);padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,0.14)">
@@ -1513,7 +1519,7 @@ body{padding-bottom:84px}
           </ul>
         </div>
         <div class="card">
-          <h3>✕ This kit is NOT:</h3>
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-3px;margin-right:4px"><circle cx="12" cy="12" r="11" fill="#FBE4EA"/><path d="M8 8l8 8M16 8l-8 8" stroke="#B93661" stroke-width="2.4" stroke-linecap="round"/></svg>This kit is NOT:</h3>
           <ul class="list no" style="margin-top:10px">
             <li><b>Not a live webinar</b> with a sales pitch at the end</li>
             <li><b>Not a certification.</b> That happens in our 120-day Accelerator</li>
@@ -1590,7 +1596,7 @@ body{padding-bottom:84px}
   </section>
 
   <!-- RISK REVERSAL -->
-  <section style="padding-top:40px;padding-bottom:40px">
+  <section id="guarantee" style="padding-top:40px;padding-bottom:40px">
     <div class="wrap">
       <div class="guarantee">
         <span class="kicker">Zero-Risk Promise</span>
@@ -1650,6 +1656,7 @@ body{padding-bottom:84px}
   <div class="wrap">
     <p><b>© 2026 Miindtraa School of Healing &amp; Training. All rights reserved.</b> NQH™ (Neurochakra Quantum Healing), From Sessions to Signature™, Signature Studio™ and the Layer Lens™ are trademarks of Miindtraa. NQH™ is a registered trademark of Miindtraa. Results vary with each practitioner's effort and implementation; no specific income or clinical outcome is guaranteed.</p>
     <p><a href="https://miindtraa.com/" target="_blank" rel="noopener">miindtraa.com</a> · <a href="https://www.instagram.com/miindtraa/" target="_blank" rel="noopener">@miindtraa</a> · <a href="mailto:support@miindtraa.com">support@miindtraa.com</a></p>
+    <p class="foot-legal"><a href="https://miindtraa.com/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="https://miindtraa.com/terms-and-conditions/" target="_blank" rel="noopener">Terms of Service</a> · <a href="https://miindtraa.com/return-policy/" target="_blank" rel="noopener">Refund Policy</a> · <a href="#guarantee">7-Day Clarity Guarantee</a></p>
   </div>
 </footer>
 
@@ -1775,7 +1782,7 @@ body{padding-bottom:84px}
   var TOURS = [
     {
       head: 'Station 1 · Build Your One-Line Answer & Instagram Bio',
-      body: 'Type who you help and the result they want. Station 1 builds your one-line answer, then AI gives you 3 sharper versions and an Instagram bio.'
+      body: 'Inside Station 1, you enter who you help and the result they want, and the Studio builds your modality-free one-line answer and IG bio.'
     },
     {
       head: 'Station 5 · Design Your Visual Signature Method Card',
@@ -1837,6 +1844,13 @@ body{padding-bottom:84px}
 })();
 </script>
 
+<script>
+(function(){
+  var bar=document.querySelector('.sticky-bar'); if(!bar) return;
+  function chk(){ bar.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>500); }
+  window.addEventListener('scroll',chk,{passive:true}); chk();
+})();
+</script>
 <script>
 /* Hero walkthrough video: paste the YouTube ID of Pankaj's 75-second walkthrough here. */
 (function(){
