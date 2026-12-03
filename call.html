@@ -684,7 +684,7 @@ footer { padding: 30px 0 46px; color: var(--muted); font-size: 12.5px; text-alig
         <p style="color:#E9D8FD;font-size:15px;margin:0">You do not need to finish all 5 modules before booking. Bring whatever you have, even a half-filled plan or two niches you are torn between.</p>
         <div class="fb-grid">
           <div class="fb-pill"><b>1. Niche &amp; Offer Audit</b>We settle your best-fit client &amp; paid first session</div>
-          <div class="fb-pill"><b>2. Layer Lens™ Reading</b>We spot where your weekly method thins out</div>
+          <div class="fb-pill"><b>2. Layer Lens™ &amp; Depth Score Reading</b>We go through your score and where your weekly method thins out</div>
           <div class="fb-pill"><b>3. 120-Day Roadmap</b>We map your path to a ₹25,000+ program</div>
         </div>
       </div>
@@ -786,10 +786,16 @@ footer { padding: 30px 0 46px; color: var(--muted); font-size: 12.5px; text-alig
             <input type="text" id="prepMod" placeholder="e.g. Reiki, ThetaHealing, Counselling Psychologist">
           </div>
           <div class="brief-field">
+            <label for="prepScore">Your Signature Depth Score (Station 4, out of 100)</label>
+            <input type="number" id="prepScore" inputmode="numeric" min="0" max="100" placeholder="e.g. 48">
+          </div>
+          <div class="brief-field">
             <label for="prepGap">What your Layer Lens™ / kit showed as your #1 gap</label>
             <select id="prepGap">
               <option value="Week Map thins out after Week 3-4">My Week Map thins out after Week 3–4</option>
               <option value="One layer (Mind, Emotion or Energy) is mostly empty">One layer (Mind, Emotion or Energy) is mostly empty</option>
+              <option value="Layers tapped but not shown: no named technique for some weeks">I tapped the layers, but can't name the technique for some weeks</option>
+              <option value="No plan for when the old pattern comes back">No plan for when the old pattern comes back</option>
               <option value="Torn between two client niches in Module 1">Torn between two client niches in Module 1</option>
               <option value="Hesitate to say my ₹25,000+ program price out loud">Hesitate to say my ₹25,000+ program price out loud</option>
               <option value="Need a steady pipeline of client conversations">Need a steady pipeline of client conversations</option>
@@ -813,10 +819,11 @@ footer { padding: 30px 0 46px; color: var(--muted); font-size: 12.5px; text-alig
 
       <table class="compare" style="color:var(--ink);margin:20px 0">
         <tr><th>Practice Pillar</th><th>Your ₹499 Kit (On Your Own)</th><th>The 120-Day Accelerator (With Us)</th></tr>
-        <tr><td><b>Your Method</b></td><td>You see where your weeks run out on the Layer Lens™</td><td>You certify in <b>NQH™</b> and fill every week with a method across Mind, Emotion &amp; Energy</td></tr>
+        <tr><td><b>Your Method</b></td><td>You see where your weeks run out, and your Signature Depth Score</td><td>You certify in <b>NQH™</b> and fill every week with a method across Mind, Emotion &amp; Energy</td></tr>
         <tr><td><b>Your Program</b></td><td>A first draft built on paper / Signature Studio™</td><td>Built live with Pankaj and signed off on a 1:1 Foundation Call</td></tr>
         <tr><td><b>Your Price</b></td><td>A number you wrote down in Station 5</td><td>A ₹25,000+ price you can say out loud, practised with Pankaj in live sales practice</td></tr>
         <tr><td><b>Your Clients</b></td><td>The number of weekly conversations you need</td><td>A simple funnel, discovery calls and Meta ads to bring those conversations in</td></tr>
+        <tr><td><b>Your AI Tools</b></td><td>Signature Studio™ and its AI Copilot prompts, on your own</td><td>The same AI tools used with guidance, plus AI help for your offer, ad copy and funnel inside Phases 2 to 4</td></tr>
         <tr><td><b>Who Is With You</b></td><td>You and the peer WhatsApp group</td><td>Dr. Amaey, Pankaj, live mentoring calls, 1:1 calls and your practitioner cohort</td></tr>
       </table>
 
@@ -831,7 +838,7 @@ footer { padding: 30px 0 46px; color: var(--muted); font-size: 12.5px; text-alig
         <div class="phase highlight" data-phcard="0">
           <div class="kicker">Phase 1</div>
           <h3>NQH™ Practitioner Certification</h3>
-          <p>Learn NQH™ from the ground up: 16 core techniques across the 4 Pillars (Mind–Brain Synergy, Emotional Mastery, Energetic Alignment &amp; Quantum Manifestation), taking each client through Remember, Release, Rewire and Reclaim. Practise on real cases and earn your IPHM-accredited NQH™ Practitioner Certificate.</p>
+          <p>Learn NQH™ from the ground up: 16 core techniques across the 4 Pillars (Mind–Brain Synergy, Emotional Mastery, Energetic Alignment &amp; Manifestation Dynamics), taking each client through Remember, Release, Rewire and Reclaim. Practise on real cases and earn your IPHM-accredited NQH™ Practitioner Certificate.</p>
         </div>
         <div class="phase" data-phcard="1">
           <div class="kicker">Phase 2</div>
@@ -961,7 +968,7 @@ footer { padding: 30px 0 46px; color: var(--muted); font-size: 12.5px; text-alig
 <footer>
   <div class="wrap">
     <p><b>© 2026 Miindtraa School of Healing &amp; Training. All rights reserved.</b> NQH™ (Neurochakra Quantum Healing), From Sessions to Signature™, Signature Studio™ and the Layer Lens™ are the property of Miindtraa. Results vary with each practitioner's effort; no income or healing outcome is guaranteed.</p>
-    <p><a href="https://www.instagram.com/miindtraa/" target="_blank" rel="noopener">@miindtraa</a> · <a href="mailto:miindtraa2024@gmail.com">miindtraa2024@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/miindtraa/" target="_blank" rel="noopener">@miindtraa</a> · <a href="mailto:support@miindtraa.com">support@miindtraa.com</a></p>
   </div>
 </footer>
 
@@ -1056,7 +1063,8 @@ footer { padding: 30px 0 46px; color: var(--muted); font-size: 12.5px; text-alig
     prepBtn.addEventListener('click', function(){
       var mod = (document.getElementById('prepMod')||{}).value || 'Not specified';
       var gap = (document.getElementById('prepGap')||{}).value || 'Layer Lens review';
-      var summary = 'From Sessions to Signature Kit Member | Modalities: ' + mod + ' | #1 Gap to review: ' + gap;
+      var sc = (document.getElementById('prepScore')||{}).value || '';
+      var summary = 'From Sessions to Signature Kit Member | Modalities: ' + mod + (sc ? ' | Signature Depth Score: ' + sc + '/100' : '') + ' | #1 Gap to review: ' + gap;
       try {
         navigator.clipboard.writeText(summary);
       } catch(e) {

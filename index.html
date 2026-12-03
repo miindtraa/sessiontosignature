@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Signature Studio · Miindtraa</title>
+<title>Signature Studio · AI Practice Studio for Healers · Miindtraa</title>
 <meta name="description" content="Signature Studio by Miindtraa School of Healing & Training. Licensed to Sessions to Signature buyers for personal use.">
 <style>
 :root{--bg:#FBF8F2;--card:#FFFFFF;--ink:#262130;--muted:#6B6475;--purple:#4A0D80;--indigo:#2D1B4E;--gold:#B07D12;--goldsoft:#F6EBD3;--line:#E4DCEA;--lilac:#F4EEFA;--good:#2F6B4F;--warn:#9B3D4A;--m:#4A0D80;--e:#C0486A;--n:#B07D12}
@@ -74,6 +74,27 @@ input:focus,textarea:focus,select:focus{outline:3px solid #d9c6ef;border-color:v
 .cells i{flex:1;height:22px;border-radius:4px;background:#ECE6F2}
 .cells.m i.f{background:var(--m)}.cells.e i.f{background:var(--e)}.cells.n i.f{background:var(--n)}
 .lgrid{overflow-x:auto}
+.week input+input{margin-top:6px;font-size:14px;background:#FFFCF5}
+.evrow{display:grid;grid-template-columns:76px 1fr 92px;align-items:center;gap:10px;font-size:14px}
+.flag{background:#FFF4F2;border:1px solid #F0D2CC;border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0}
+.dqq{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:#fff}
+.dqq p{margin:0 0 8px;font-weight:650;font-size:15px}
+.dqc{display:flex;flex-wrap:wrap;gap:6px}
+.dqc button{border:1px solid #d6cbe2;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;min-height:34px}
+.dqc button.on{background:var(--purple);border-color:var(--purple);color:#fff}
+.dqq textarea{min-height:56px;margin-top:8px;font-size:14px}
+.sc{border-radius:16px;padding:20px;background:linear-gradient(160deg,#2D1B4E,#4A0D80);color:#fff;margin:16px 0}
+.sc .big{font:700 54px/1 Georgia,serif;color:#F3D27A}
+.sc .big small{font-size:20px;color:#E6DAF5}
+.sc .band{font-weight:700;font-size:17px;margin:6px 0 12px}
+.sc .ln{display:grid;grid-template-columns:1fr auto;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.16);font-size:14px}
+.sc .ln small{display:block;color:#E6DAF5;font-size:12.5px}
+.sc .ln b{color:#F3D27A;white-space:nowrap}
+.aibadge{display:inline-block;background:#F3D27A;color:#2D1B4E;font-size:10px;font-weight:800;letter-spacing:1.2px;border-radius:999px;padding:3px 8px;vertical-align:middle;margin-left:6px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.trio div{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;font-size:13.5px}
+.trio b{display:block;color:var(--indigo);font-size:14.5px;margin-bottom:4px}
+@media(max-width:560px){.trio{grid-template-columns:1fr}}
 .lgrid table{border-collapse:collapse;width:100%;font-size:13px}
 .lgrid td.c,.lgrid th:nth-child(n+3){width:58px;text-align:center}
 @media(max-width:420px){.lgrid table{font-size:12px}.lgrid td,.lgrid th{padding:5px 4px}.lgrid td.c,.lgrid th:nth-child(n+3){width:44px}}
@@ -137,8 +158,8 @@ input:focus,textarea:focus,select:focus{outline:3px solid #d9c6ef;border-color:v
 <body>
 <div id="gate" class="gate">
   <div class="kicker">Sessions to Signature</div>
-  <h1>Signature Studio</h1>
-  <p class="lead">Enter the access code from your kit (Start Here lesson).</p>
+  <h1>Signature Studio <span class="aibadge">AI</span></h1>
+  <p class="lead">The AI practice studio for healers, therapists and coaches. Enter the access code from your kit (Start Here lesson).</p>
   <form id="gateForm" onsubmit="return window.__gateGo()" autocomplete="off">
   <label class="f"><input type="text" id="code" placeholder="Access code" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go"></label>
   <button class="btn" id="codeBtn" type="submit">Open my studio</button>
@@ -150,15 +171,15 @@ input:focus,textarea:focus,select:focus{outline:3px solid #d9c6ef;border-color:v
 <div id="app" style="display:none">
   <div class="top">
     <div class="bar">
-      <div class="brand">miindtraa<small>SIGNATURE STUDIO</small></div>
+      <div class="brand">miindtraa<small>AI SIGNATURE STUDIO</small></div>
       <div style="display:flex;align-items:center;gap:10px"><span class="savedot" id="saved">Saved on this device</span><a class="callpill" id="callpill" href="https://miindtraa.github.io/sessiontosignature/call.html?from=studio-top" target="_blank" rel="noopener">Book a call with Pankaj</a></div>
     </div>
     <nav class="nav" id="nav" aria-label="Stations"></nav>
   </div>
   <main id="main"></main>
   <div class="foot">
-    <p><b>© 2026 Miindtraa School of Healing &amp; Training. All rights reserved.</b> Signature Studio, Sessions to Signature, the Layer Lens™ and all kit content are the intellectual property of Miindtraa. NQH™ (Neurochakra Quantum Healing) is a trademark of Miindtraa. This studio is licensed to you for your own practice only. Please do not copy, share, teach or resell it.</p>
-    <p>Your answers stay in this browser on this device. Nothing is sent to Miindtraa. Use "Save a backup" to keep a copy. Support: <a href="mailto:miindtraa2024@gmail.com">miindtraa2024@gmail.com</a> · <a href="https://www.instagram.com/miindtraa/" target="_blank" rel="noopener">@miindtraa</a></p>
+    <p><b>© 2026 Miindtraa School of Healing &amp; Training. All rights reserved.</b> Signature Studio, Sessions to Signature, the Layer Lens™ and all kit content are the intellectual property of Miindtraa. NQH™ (Neurochakra Quantum Healing) is a registered trademark of Miindtraa. This studio is licensed to you for your own practice only. Please do not copy, share, teach or resell it.</p>
+    <p>Your answers stay in this browser on this device. Nothing is sent to Miindtraa. Use "Save a backup" to keep a copy. Support: <a href="mailto:support@miindtraa.com">support@miindtraa.com</a> · <a href="https://www.instagram.com/miindtraa/" target="_blank" rel="noopener">@miindtraa</a></p>
     <div class="btns noprint"><button class="btn ghost small" id="bk">Save a backup</button><label class="btn ghost small" style="cursor:pointer">Restore a backup<input type="file" id="rs" accept="application/json" hidden></label><button class="btn ghost small" id="ex">Load Ritu's example</button><button class="btn ghost small" id="clr">Start fresh</button></div>
   </div>
 </div>
@@ -184,12 +205,12 @@ input:focus,textarea:focus,select:focus{outline:3px solid #d9c6ef;border-color:v
   window.addEventListener('error',function(e){window.__lastErr=(e&&e.message)||'error'});
   window.__gateGo=function(){
     var v=document.getElementById('code').value;
-    if(h(v)!==window.__ACCESS){msg('That code does not match. Check the Start Here lesson in your course, or write to miindtraa2024@gmail.com.');return false}
+    if(h(v)!==window.__ACCESS){msg('That code does not match. Check the Start Here lesson in your course, or write to support@miindtraa.com.');return false}
     try{localStorage.setItem('miindtraa-signature-studio-v2-ok',window.__ACCESS)}catch(e){}
     if(typeof window.__openApp==='function'){
-      try{window.__openApp()}catch(e){msg('The Studio could not start here ('+e.message+'). Please open this link in Chrome or Safari, or write to miindtraa2024@gmail.com.')}
+      try{window.__openApp()}catch(e){msg('The Studio could not start here ('+e.message+'). Please open this link in Chrome or Safari, or write to support@miindtraa.com.')}
     }else{
-      msg('This browser could not load the Studio'+(window.__lastErr?' ('+window.__lastErr+')':'')+'. Please open this link in Chrome (Android) or Safari (iPhone), or write to miindtraa2024@gmail.com.');
+      msg('This browser could not load the Studio'+(window.__lastErr?' ('+window.__lastErr+')':'')+'. Please open this link in Chrome (Android) or Safari (iPhone), or write to support@miindtraa.com.');
     }
     return false;
   };
@@ -207,11 +228,11 @@ const $=s=>document.querySelector(s);
 function studioHash(s){s=String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'');let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}
 window.studioHash=studioHash;
 
-const blankWeek=()=>({t:'',m:false,e:false,n:false,x:false});
+const blankWeek=()=>({t:'',h:'',m:false,e:false,n:false,x:false});
 const D={name:'',title:'',contact:'',trainings:'',helped:'',who:'',problem:'',result:'',line:'',bio:'',
  fsName:'',fsProblem:'',fsWalk:'',fsSteps:'',fsNot:'',fsLength:'75 minutes',fsPrice:1500,fsFormat:'Online 1:1',door:[false,false,false,false,false],
  question:'',plen:12,psess:8,weeks:Array.from({length:12},blankWeek),
- gapWeeks:'',gapPattern:'',
+ gapWeeks:'',gapPattern:'',dq:[0,0,0,0,0],between:'',comeback:'',marker:'',planWeek:0,
  stages:[{n:'',w:'',c:''},{n:'',w:'',c:''},{n:'',w:'',c:''},{n:'',w:'',c:''},{n:'',w:'',c:''}],
  method:'',pname:'',pchange:'',pincl:'',pnot:'',plimits:'',pmax:6,pprice:25000,
  after:'',still:'',takes:'',nextline:'',
@@ -222,7 +243,7 @@ try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.v===1)d=merge(
 function merge(o){const r=JSON.parse(JSON.stringify(D));if(!o||typeof o!=='object')return r;for(const k of Object.keys(D)){if(o[k]===undefined)continue;if(typeof D[k]===typeof o[k]||Array.isArray(D[k]))r[k]=o[k]}
  if(!Array.isArray(r.weeks))r.weeks=D.weeks;while(r.weeks.length<12)r.weeks.push(blankWeek());r.weeks=r.weeks.slice(0,12).map(w=>({...blankWeek(),...w}));
  if(!Array.isArray(r.stages))r.stages=D.stages;while(r.stages.length<5)r.stages.push({n:'',w:'',c:''});r.stages=r.stages.slice(0,5);
- if(!Array.isArray(r.door))r.door=D.door;r.stage=Math.min(8,Math.max(0,parseInt(r.stage)||0));return r}
+ if(!Array.isArray(r.door))r.door=D.door;if(!Array.isArray(r.dq))r.dq=D.dq.slice();while(r.dq.length<5)r.dq.push(0);r.dq=r.dq.slice(0,5).map(x=>[0,1,2,3].includes(+x)?+x:0);r.stage=Math.min(8,Math.max(0,parseInt(r.stage)||0));return r}
 function save(){try{localStorage.setItem(KEY,JSON.stringify({v:1,d}));$('#saved').textContent='Saved on this device'}catch(e){$('#saved').textContent='Not saved: use Save a backup'}}
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=k=>Math.max(0,Number(d[k])||0);
@@ -231,7 +252,7 @@ function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';cl
 
 /* ---------- field helpers ---------- */
 function F(k,label,help='',type='text',ph=''){const v=esc(d[k]);const inp=type==='area'?`<textarea data-k="${k}" placeholder="${esc(ph)}">${v}</textarea>`:`<input type="${type==='num'?'number':'text'}" ${type==='num'?'inputmode="numeric" min="0"':''} data-k="${k}" value="${v}" placeholder="${esc(ph)}">`;return `<label class="f"><span>${label}</span>${inp}${help?`<small>${help}</small>`:''}</label>`}
-function AI(title,promptFn,what){return `<div class="ai"><div class="kicker">Ask AI to help</div><p style="margin:6px 0 4px"><b>${title}</b></p><p class="note">${what}</p><div class="btns"><button class="btn small" data-ai="${promptFn}" data-to="gpt">Open in ChatGPT</button><button class="btn ghost small" data-ai="${promptFn}" data-to="copy">Copy for Claude or Gemini</button></div><details><summary>See the prompt</summary><pre id="pv-${promptFn}"></pre></details><p class="note" style="margin-top:8px">ChatGPT opens with your prompt ready (we also copy it for you, so if the ChatGPT phone app opens blank, long-press the message box and tap Paste). Press send, then copy the answer you like back into the boxes here. Keep client names out of AI.</p></div>`}
+function AI(title,promptFn,what,extra=''){return `<div class="ai"><div class="kicker">AI Copilot <span class="aibadge">AI</span></div><p style="margin:6px 0 4px"><b>${title}</b></p><p class="note">${what}</p>${extra}<div class="btns"><button class="btn small" data-ai="${promptFn}" data-to="gpt">Open in ChatGPT</button><button class="btn small" data-ai="${promptFn}" data-to="claude">Open in Claude</button><button class="btn ghost small" data-ai="${promptFn}" data-to="copy">Copy for Gemini</button></div><details><summary>See the prompt</summary><pre id="pv-${promptFn}"></pre></details><p class="note" style="margin-top:8px">Your AI opens with an expert prompt written by our team, with your answers already inside (we also copy it, so if the phone app opens blank, long-press the message box and tap Paste). Press send, then bring the answer you like back into the boxes here. The free plan of any of these works. Keep client names out of AI.</p></div>`}
 function pk(id,text,inside){return `<div class="pk noprint"><div class="pkh"><span class="av">P</span><b>A note from Pankaj</b></div><p style="margin:0 0 6px">${text}</p>${inside?`<div class="in"><b>Inside the NQH™ Healer Accelerator:</b> ${inside}</div>`:''}<a class="btn small gold" href="${CALL}-${id}" target="_blank" rel="noopener">Book my free Readiness Call →</a></div>`}
 function nextPrev(){const i=d.stage;return `<div class="navbtm noprint">${i>0?`<button class="btn ghost" data-go="${i-1}">← Back</button>`:'<span></span>'}${i<8?`<button class="btn" data-go="${i+1}">Next: ${STATIONS[i+1].short} →</button>`:''}</div>`}
 const RULES='Rules: use only the facts I give you. Do not invent qualifications, results, testimonials, techniques or medical claims. Plain, warm English that my clients would use. No jargon, no em dashes.';
@@ -250,8 +271,9 @@ const STATIONS=[
 ];
 
 function welcome(){return `<div class="kicker">Sessions to Signature</div><h1>Welcome to your Signature Studio</h1>
-<p class="lead">This is where your kit turns into finished pieces you can use: your one line, your first session, your week-by-week program, your Layer Lens™, your own named method, your scripts and a One-Pager you can send to clients.</p>
-<div class="card tint"><h3 style="margin-top:0">How it works</h3><p>Go station by station. Each one matches a module in your kit. Fill the boxes in your own words. Whenever you want help with wording, press <b>Open in ChatGPT</b>. Your answers are already inside the prompt, so you only press send.</p><p class="note" style="margin:0">Everything saves on this device as you type. Use "Save a backup" at the bottom before you switch phones or laptops.</p></div>
+<p class="lead">Your AI practice studio. This is where your kit turns into finished pieces you can use: your one line, your first session, your week-by-week program, your Layer Lens™ and Signature Depth Score, a session plan for any week, your own named method, your scripts and a One-Pager you can send to clients.</p>
+<div class="trio"><div><b>Built-in checks</b>The Studio reads what you type and checks it on the spot: the Layer Lens™, the Signature Depth Score, the Door Test and your session math.</div><div><b>AI Copilot <span class="aibadge">AI</span></b>Expert prompts written by two counselling psychologists, with your answers already inside. One tap opens them in ChatGPT or Claude: an AI supervisor for your program, an AI session planner, an AI client to practise your price with.</div><div><b>People</b>When you want a human to look at it, Pankaj's team reads your plan with you on a free Practitioner Readiness Call.</div></div>
+<div class="card tint"><h3 style="margin-top:0">How it works</h3><p>Go station by station. Each one matches a module in your kit. Fill the boxes in your own words. Whenever you want help, press <b>Open in ChatGPT</b> or <b>Open in Claude</b>. Your answers are already inside the prompt, so you only press send.</p><p class="note" style="margin:0">Everything saves on this device as you type. Use "Save a backup" at the bottom before you switch phones or laptops.</p></div>
 <h2>First, about you</h2>
 ${F('name','Your name or practice name')}
 ${F('title','Your professional title','Only titles and qualifications you actually hold.')}
@@ -292,8 +314,8 @@ ${pk('s2','Not sure whether to charge for the first session, or how much? This i
 ${AI('Check my first session','p2','Gets you a tighter First Session Sheet and an overstuff check.')}
 <p class="note">Copy this into Section 2 of your plan.</p>${nextPrev()}`}
 
-function st3(){const n=Math.min(12,num('plen')||12);let w='';for(let i=0;i<n;i++){const x=d.weeks[i];w+=`<div class="week"><div class="wh">Week ${i+1}</div><input type="text" data-wk="${i}" value="${esc(x.t)}" placeholder="What happens in this session?"><div class="chips">${['m','e','n','x'].map(k=>`<button class="chip ${k} ${x[k]?'on':''}" data-chip="${i}:${k}">${{m:'Mind',e:'Emotion',n:'Energy',x:'Not sure'}[k]}</button>`).join('')}</div></div>`}
-return `<div class="kicker">Station 3 · Module 3</div><h1>Your Week Map</h1><p class="lead">Your program, one line per week. Then tap what each session works on. Be honest. Nobody else sees this.</p>
+function st3(){const n=Math.min(12,num('plen')||12);let w='';for(let i=0;i<n;i++){const x=d.weeks[i];w+=`<div class="week"><div class="wh">Week ${i+1}</div><input type="text" data-wk="${i}" value="${esc(x.t)}" placeholder="What happens in this session?"><input type="text" data-wh="${i}" value="${esc(x.h)}" placeholder="Technique or tool you will use (e.g. EFT tapping on bedtime worry)"><div class="chips">${['m','e','n','x'].map(k=>`<button class="chip ${k} ${x[k]?'on':''}" data-chip="${i}:${k}">${{m:'Mind',e:'Emotion',n:'Energy',x:'Not sure'}[k]}</button>`).join('')}</div></div>`}
+return `<div class="kicker">Station 3 · Module 3</div><h1>Your Week Map</h1><p class="lead">Your program, one line per week. Add the technique you will use, then tap what each session works on. Be honest. Nobody else sees this, and the Lens in Station 4 checks your taps against what you wrote.</p>
 ${F('question','What does a happy first-session client ask you as they leave?','','text','How do I make this last?')}
 <div class="row"><label class="f"><span>Program length</span><select data-k="plen">${[6,9,12].map(x=>`<option value="${x}" ${+d.plen===x?'selected':''}>${x} weeks</option>`).join('')}</select></label>${F('psess','Number of sessions','','num')}</div>
 <div class="card tint" style="padding:12px 14px"><span class="note"><b style="color:var(--m)">Mind</b>: thoughts, beliefs, the story they tell themselves. <b style="color:var(--e)">Emotion</b>: feelings held in the body. <b style="color:var(--n)">Energy</b>: chakras, the energy field, how they feel in their body and space.</span></div>
@@ -319,28 +341,97 @@ function lens(){const n=Math.min(12,num('plen')||12),W=d.weeks.slice(0,n);
  let jumps=0;const prim=W.map(w=>isOpen(w)?null:(['m','e','n'].filter(k=>w[k]).join('')));for(let i=2;i<prim.length;i++){if(prim[i]&&prim[i-1]&&prim[i-2]&&prim[i]===prim[i-2]&&prim[i]!==prim[i-1])jumps++}
  if(jumps>=2)notes.push('The focus jumps back and forth between layers from week to week. A client follows a plan more easily when each stage has one clear job.');
  const filled=W.some(w=>w.t.trim());
- if(filled&&!open.length&&!low.length)notes.push('Your program already works across all three layers, with no open weeks. That is rare. Keep this map close when you write your method in Station 5.');
- const gaps=filled&&(open.length>=2||low.length>0);
- return {n,c,open,notes,gaps,low,filled,isOpen,W}}
+ const LX={m:/\b(belie|thought|think|reframe|cbt|nlp|stor(y|ies)|journal|affirm|meaning|perspective|insight|self[- ]?talk|mindset|cogniti|schema|value|identity|visuali|hypno|timeline|counsel|socratic|goal|decision|awareness|understand|psycho|narrative|critic|mind|clarity|switch ?word|subconscious)/i,
+  e:/\b(emotion|feel|releas|eft|tapping|grief|griev|anger|angry|fear|guilt|shame|inner ?child|trauma|cry|tears|somatic|body|sedona|forgiv|hurt|anxi|sad|ho.?oponopono|emdr|regression|resent|let(ting)? go)/i,
+  n:/\b(energ|chakra|reiki|aura|pran|breath|field|theta|crystal|sound|bowl|ground|cord|meridian|kundalini|frequen|mudra|vibration|cleans|smudg|angel|symbol|mantra|access bars|tarot|akashic)/i};
+ const GEN=/^(talk|talking|discussion|discuss|session|healing|review|chat|check-?in|tbd|na|n\/a|same|continue|as before|-)\.?$/i;
+ const tagged={m:0,e:0,n:0},shown={m:0,e:0,n:0},unshown=[];let withTool=0,allThree=0;const toolCount={};
+ W.forEach((w,i)=>{if(isOpen(w))return;const txt=(w.t+' '+(w.h||''));const h=(w.h||'').trim();
+  if(h.length>=3&&!GEN.test(h)){withTool++;const key=h.toLowerCase().replace(/[^a-z ]/g,'').trim();if(key)toolCount[key]=(toolCount[key]||[]).concat(i+1)}
+  if(w.m&&w.e&&w.n)allThree++;
+  ['m','e','n'].forEach(k=>{if(!w[k])return;tagged[k]++;if(LX[k].test(txt))shown[k]++;else unshown.push({w:i+1,k})})});
+ const repeats=Object.entries(toolCount).filter(([k,v])=>v.length>=3).map(([k,v])=>({tool:k,weeks:v}));
+ const tagTotal=tagged.m+tagged.e+tagged.n,shownTotal=shown.m+shown.e+shown.n;
+ const nm={m:'Mind',e:'Emotion',n:'Energy'};
+ if(filled&&allThree>=Math.ceil(n*0.6))notes.push(`You tapped all three layers on ${allThree} of ${n} weeks. Tapping a layer is easy. The question is how each one is worked in that session, so the Lens now checks your taps against what you wrote.`);
+ if(unshown.length){const by={m:[],e:[],n:[]};unshown.forEach(u=>by[u.k].push(u.w));['m','e','n'].forEach(k=>{if(by[k].length)notes.push(`${nm[k]} is tapped in week ${by[k].join(', ')}, but nothing you wrote for ${by[k].length===1?'that week':'those weeks'} shows how the ${name[k]} layer is worked.`)})}
+ if(filled&&withTool<n-open.length)notes.push(`${n-open.length-withTool} of your planned weeks have no technique named yet.`);
+ repeats.forEach(r=>notes.push(`The same technique ("${r.tool}") carries weeks ${r.weeks.join(', ')}. Check that each of those weeks still moves the client somewhere new.`));
+ if(filled&&!open.length&&!low.length&&!unshown.length&&withTool>=n)notes.push('Every week names a technique, and every layer you tapped shows up in what you wrote. That is rare. Now answer the depth check below.');
+ const gaps=filled&&(open.length>=2||low.length>0||unshown.length>0);
+ return {n,c,open,notes,gaps,low,filled,isOpen,W,tagged,shown,unshown,tagTotal,shownTotal,withTool,allThree,repeats}}
+
+/* ---------- Signature Depth Score ---------- */
+const DQ=[
+ {q:'In every session, I know which layer I work on first, second and third, and why that order.',k:null},
+ {q:'My client has a set practice between sessions that holds the change.',k:'between',ph:'What exactly does the client do between sessions, and for how long?'},
+ {q:'I have a plan for the week the old pattern comes back (it often does, somewhere around week 4 to 8).',k:'comeback',ph:'What do you do in that session, step by step?'},
+ {q:'I can show my client a clear before-and-after marker of change.',k:'marker',ph:'What do you measure or ask, at the start and at the end?'},
+ {q:'I could run week 7 for a brand-new client exactly the same way, step by step.',k:null}];
+function depth(){const L=lens(),n=L.n,parts=[];
+ const tgt=Math.max(1,Math.ceil(n*0.75)),cov=L.filled?Math.round(((Math.min(L.c.m,tgt)+Math.min(L.c.e,tgt)+Math.min(L.c.n,tgt))/(3*tgt))*20):0;
+ parts.push({id:'cov',t:'Layers covered',s:cov,of:20,ok:cov>=17,why:`Mind ${L.c.m}, Emotion ${L.c.e}, Energy ${L.c.n} of ${n} weeks. Full marks need each layer in at least ${tgt} weeks.`});
+ const ev=L.tagTotal?Math.round(L.shownTotal/L.tagTotal*20):0;
+ parts.push({id:'ev',t:'Layers shown, not just tapped',s:ev,of:20,ok:ev>=17,why:L.unshown.length?`${L.unshown.length} tapped layer${L.unshown.length===1?'':'s'} with no visible way of working ${L.unshown.length===1?'it':'them'}.`:(L.tagTotal?'Every tapped layer is backed by what you wrote.':'Nothing tapped yet.')});
+ const tl=Math.round((L.withTool/n)*10);
+ parts.push({id:'tool',t:'A named technique every week',s:tl,of:10,ok:tl>=9,why:`${L.withTool} of ${n} weeks name a technique.`});
+ const fl=Math.max(0,5-L.open.length-L.repeats.length*2);
+ parts.push({id:'flow',t:'No open or repeated weeks',s:fl,of:5,ok:fl>=4,why:L.open.length||L.repeats.length?`${L.open.length} open week${L.open.length===1?'':'s'}${L.repeats.length?`, ${L.repeats.length===1?'1 technique carries':L.repeats.length+' techniques each carry'} 3 or more weeks`:''}.`:'Every week has its own job.'});
+ const lab=['order','between','comeback','marker','repeat'];
+ DQ.forEach((x,i)=>{let a=d.dq[i]||0,v=a===1?1:a===2?.5:0,why=a===1?'You said yes.':a===2?'You said partly.':a===3?'You said not yet.':'Not answered yet.';
+  if(a===1&&x.k&&(d[x.k]||'').trim().length<15){v=.5;why='You said yes. Write it down below to get the full score.'}
+  if(a===1&&i===4&&(L.withTool<n-L.open.length||L.open.length)){v=.5;why='You said yes, and some weeks have no technique or are open, so the Lens counts it as partly.'}
+  if(a===1&&i===0&&L.unshown.length>2){v=.5;why='You said yes, and several tapped layers are not shown in your plan, so the Lens counts it as partly.'}
+  parts.push({id:lab[i],t:['Order inside each session','Practice between sessions','A plan for when the pattern returns','Before-and-after marker','Repeatable, step by step'][i],s:Math.round(v*9),of:9,ok:v===1,why})});
+ const total=parts.reduce((a,p)=>a+p.s,0),answered=d.dq.filter(x=>x).length;
+ const band=total>=85?'Signature-ready method':total>=60?'Strong plan, thin method':total>=35?'A plan, not yet a method':'A list of sessions';
+ return {L,parts,total,band,answered}}
+function scoreCard(D2){return `<div class="sc"><div class="kicker" style="color:#F3D27A">Your Signature Depth Score</div><div class="big">${D2.total}<small> / 100</small></div><div class="band">${D2.band}${D2.answered<5?` <span style="font-weight:400;font-size:13px;color:#E6DAF5">(answer all 5 depth questions for your full score)</span>`:''}</div>${D2.parts.map(p=>`<div class="ln"><div>${p.ok?'✓':'○'} ${esc(p.t)}<small>${esc(p.why)}</small></div><b>${p.s} / ${p.of}</b></div>`).join('')}</div>`}
+const NQH_FIX={ev:'A named technique for each layer. NQH™ gives you 16 core techniques across the 4 Pillars, so every week says exactly what you do for the mind, the emotions and the energy.',
+ tool:'A named technique for each layer. NQH™ gives you 16 core techniques across the 4 Pillars, so every week says exactly what you do for the mind, the emotions and the energy.',
+ cov:'All three layers in one structure. The 4 Pillars (Mind-Brain Synergy, Emotional Mastery, Energetic Alignment, Manifestation Dynamics) make sure no layer is left out.',
+ order:'One order inside every session and across the program: Remember, Release, Rewire, Reclaim (the 4R sequence).',
+ comeback:'A way to read a pattern that returns. NQH™ looks for three invisible blocks: the Trauma-Energy Loop, the Identity Lock and the Manifestation Paradox.',
+ between:'Practice between sessions. In Phase 2 of the Accelerator we design what your client does between sessions with you, inside your own program.',
+ marker:'Markers of change. You practise on real cases and submit 5 case studies for certification, so you learn to show a client where they started and where they are now.',
+ repeat:'Repeatable delivery. You practise each technique in live demo and practice sessions until you can run it the same way for every client.',
+ flow:'Every week with its own job. The 4R sequence gives each stage of your program a clear purpose, so weeks stop repeating or staying open.'};
+function nqhCard(D2){const all=[...new Set(D2.parts.filter(p=>!p.ok).sort((a,b)=>(a.s/a.of)-(b.s/b.of)).map(p=>NQH_FIX[p.id]))],miss=all.slice(0,4);
+ if(!D2.L.filled)return '';
+ if(!miss.length)return `<div class="card dark"><div class="kicker" style="color:#F3D27A">Where NQH™ fits</div><h3>Your method is genuinely structured</h3><p>That is rare, and you built it. Healers at this level usually come to us for two things: an IPHM-accredited certification that gives the method a recognised name, and a steady flow of clients to fill it. If either matters to you, bring your score to a free Practitioner Readiness Call.</p><p style="margin:0"><a class="btn gold" href="${CALL}-s4" target="_blank" rel="noopener">Bring my score to a free Readiness Call →</a></p></div>`;
+ return `<div class="card dark"><div class="kicker" style="color:#F3D27A">Where NQH™ fits</div><h3>What your score is missing, and what NQH™ adds there</h3><ul style="padding-left:18px;margin:0 0 12px">${miss.map(t=>`<li style="margin:0 0 8px">${esc(t)}</li>`).join('')}</ul>${all.length>4?`<p class="note" style="color:#E6DAF5">Plus ${all.length-4} more gap${all.length-4===1?'':'s'} we can look at together.</p>`:''}<p>Dr. Amaey Parekh and I had 35+ modalities between us, and our sessions still felt improvised. That is why we built NQH™ (Neurochakra Quantum Healing): it holds the skills you already have inside one science-backed structure, so every week of a 6, 9 or 12-week program works on mind, emotion and energy together. You can finish this kit without it. If you want to close these gaps properly, bring your score to a free Practitioner Readiness Call.</p><p style="margin:0"><a class="btn gold" href="${CALL}-s4" target="_blank" rel="noopener">Bring my score to a free Readiness Call →</a></p><p class="note" style="color:#E6DAF5;margin:8px 0 0">Pankaj</p></div>`}
 function cells(k,v,n){let s='';for(let i=0;i<n;i++)s+=`<i class="${i<v?'f':''}"></i>`;return `<div class="cells ${k}">${s}</div>`}
 function st4(){const L=lens();if(!L.filled)return `<div class="kicker">Station 4 · Module 3</div><h1>Your Layer Lens™</h1><p class="lead">Fill a few weeks in Station 3 first. Then come back here.</p>${nextPrev()}`;
-const rows=L.W.map((w,i)=>`<tr><td>${i+1}</td><td>${esc(w.t)||'<i>empty</i>'}</td>${L.isOpen(w)?'<td class="c" colspan="3" style="color:#9B3D4A">Open</td>':['m','e','n'].map(k=>`<td class="c" style="color:var(--${k})">${w[k]?'✓':''}</td>`).join('')}</tr>`).join('');
-return `<div class="kicker">Station 4 · Module 3</div><h1>Your Layer Lens™</h1><p class="lead">This is your program the way most healers never get to see it: how much of it works on the mind, the emotions and the energy of your client.</p>
+const D2=depth();
+const rows=L.W.map((w,i)=>`<tr><td>${i+1}</td><td>${esc(w.t)||'<i>empty</i>'}${w.h?`<br><small class="note">${esc(w.h)}</small>`:''}</td>${L.isOpen(w)?'<td class="c" colspan="3" style="color:#9B3D4A">Open</td>':['m','e','n'].map(k=>`<td class="c" style="color:var(--${k})">${w[k]?(L.unshown.some(u=>u.w===i+1&&u.k===k)?'<span title="Tapped, not shown" style="color:#9B3D4A">?</span>':'✓'):''}</td>`).join('')}</tr>`).join('');
+const evr=k=>{const t=L.tagged[k],sh=L.shown[k];return `<div class="evrow"><b style="color:var(--${k})">${({m:'Mind',e:'Emotion',n:'Energy'})[k]}</b>${cells(k,sh,Math.max(t,1))}<span>${sh} of ${t} shown</span></div>`};
+const wkOpts=L.W.map((w,i)=>`<option value="${i}" ${(+d.planWeek||0)===i?'selected':''}>Week ${i+1}${w.t?': '+esc(w.t.slice(0,40)):''}</option>`).join('');
+return `<div class="kicker">Station 4 · Module 3</div><h1>Your Layer Lens™ and Signature Depth Score</h1><p class="lead">Most healers never see their program this way: what it works on, whether the plan actually shows it, and how deep the method goes.</p>
+<h2>1. What you tapped</h2>
 <div class="card"><div class="lens">
 <div class="lrow"><b style="color:var(--m)">Mind</b>${cells('m',L.c.m,L.n)}<span>${L.c.m} of ${L.n}</span></div>
 <div class="lrow"><b style="color:var(--e)">Emotion</b>${cells('e',L.c.e,L.n)}<span>${L.c.e} of ${L.n}</span></div>
 <div class="lrow"><b style="color:var(--n)">Energy</b>${cells('n',L.c.n,L.n)}<span>${L.c.n} of ${L.n}</span></div>
 <div class="note">Open weeks: <b>${L.open.length}</b>${L.open.length?` (week ${L.open.join(', ')})`:''}</div></div></div>
-<div class="card gold"><h3 style="margin-top:0">What the Lens noticed</h3>${L.notes.map(t=>`<p>${esc(t)}</p>`).join('')}</div>
+<h2>2. What your plan actually shows</h2>
+<p class="note" style="margin-top:-4px">The Lens reads what you wrote for each week and the technique you named, and checks whether it shows a way of working each layer you tapped.</p>
+<div class="card"><div class="lens">${evr('m')}${evr('e')}${evr('n')}</div></div>
+<div class="card gold"><h3 style="margin-top:0">What the Lens noticed</h3>${L.notes.map(t=>`<p>${esc(t)}</p>`).join('')||'<p>Nothing to flag. Your taps match what you wrote.</p>'}</div>
 <div class="lgrid"><table><tr><th>Week</th><th>What happens</th><th>Mind</th><th>Emotion</th><th>Energy</th></tr>${rows}</table></div>
+<p class="note">✓ shown in your plan · <span style="color:#9B3D4A;font-weight:800">?</span> tapped, but your words do not show how. Go back to Station 3 and name the technique to fix it.</p>
+<h2>3. The depth check</h2>
+<p class="note" style="margin-top:-4px">Five questions a senior supervisor would ask about any program. Where it says "write it down", a yes only counts in full once you do.</p>
+${DQ.map((x,i)=>`<div class="dqq"><p>${i+1}. ${esc(x.q)}</p><div class="dqc">${[[1,'Yes'],[2,'Partly'],[3,'Not yet']].map(([v,l])=>`<button type="button" class="${(d.dq[i]||0)===v?'on':''}" data-dq="${i}:${v}">${l}</button>`).join('')}</div>${x.k?`<textarea data-k="${x.k}" placeholder="${esc(x.ph)} (write it down)">${esc(d[x.k])}</textarea>`:''}</div>`).join('')}
+<div id="depthOut">${scoreCard(D2)}</div>
 <h2>Why this matters</h2><p>A person holds a pattern in their mind, their emotions and their energy at the same time. Work on one, and the other two can pull it back. This is why so many clients feel light after a session and come back three weeks later with the same thing.</p>
-<p>It matters for your price too. A client says yes to a 12-week program when they can see a reason behind every week. Open weeks are hard to explain, and harder to charge for.</p>
-${!L.gaps?pk('s4','Your Lens looks strong. On a Readiness Call we can look at how you would explain it to a client, and what a 12-week program at a premium price would need from you.','you take a program like this, certify in NQH™, and build the pipeline that fills it.'):''}
-${L.gaps?`<div class="card dark"><div class="kicker" style="color:#F3D27A">Where NQH™ fits</div><h3>This gap is the reason we built NQH™</h3><p>Dr. Amaey Parekh and I saw it in our own practice first, and then in almost every healer who came to train with us. We had 35+ modalities between us, and our sessions still felt improvised. NQH™ (Neurochakra Quantum Healing) holds the skills you already have inside one structure of 16 core techniques across the 4 Pillars, taking each client through Remember, Release, Rewire and Reclaim, so every week of a 6, 9 or 12-week program works on mind, emotion and energy together.</p><p>You can finish this kit without it. If you want to fill these gaps properly, bring this Layer Lens to a free Practitioner Readiness Call.</p><p style="margin:0"><a class="btn gold" href="${CALL}-s4" target="_blank" rel="noopener">Bring my Layer Lens to a free Readiness Call →</a></p><p class="note" style="color:#E6DAF5;margin:8px 0 0">Pankaj</p></div>`:''}
+<p>It matters for your price too. A client says yes to a 12-week program when they can see a reason behind every week. Open weeks, and weeks you cannot explain step by step, are hard to charge for.</p>
+<div id="nqhOut">${nqhCard(D2)}</div>
+<h2>Bring in your AI supervisor</h2>
+${AI('AI Supervisor Review of my program','p4','A strict second opinion. AI reads your whole Week Map, techniques, taps and depth answers like a senior supervisor, rates six areas out of 10 and names your three biggest gaps.')}
+${AI('AI Session Planner: plan one week in detail','p9','AI writes a minute-by-minute plan for the session you pick, using only the techniques you are trained in. Where your trainings have no tool for a layer, it says so instead of making one up.',`<label class="f" style="margin:8px 0 0"><span>Which week?</span><select id="planWk">${wkOpts}</select></label>`)}
 ${F('gapWeeks','The weeks where I am not sure what to do','','text',L.open.length?'Weeks '+L.open.join(', '):'')}
 ${F('gapPattern','What clients tell me when the same pattern comes back','','area')}
-${AI('Get a deeper reading of my program','p4','AI reads your Week Map and coverage, and points out weeks that look vague or repeated.')}
-<p class="note">Take a screenshot of your Lens, or copy the numbers into Section 3 of your plan.</p>${nextPrev()}`}
+<p class="note">Take a screenshot of your Lens and your score, or copy the numbers into Section 3 of your plan.</p>${nextPrev()}`}
 
 function st5(){const n=Math.min(12,num('plen')||12);
 return `<div class="kicker">Station 5 · Module 3</div><h1>Name your method</h1><p class="lead">This is where your program stops being "12 sessions with me" and becomes something that belongs to you.</p>
@@ -410,7 +501,7 @@ ${d.pnot?`<p><b>Not included:</b> ${esc(d.pnot)}</p>`:''}${d.plimits?`<p><b>Supp
 <h3>Length, investment and how to begin</h3><p><b>${esc(d.plen)} weeks · ${esc(d.psess)} sessions · ${rs(num('pprice'))}</b></p><p>Begin with ${esc(d.fsName)||'my first session'}${d.fsLength?' ('+esc(d.fsLength)+', '+rs(num('fsPrice'))+')':''}. If you would like to continue, we talk about the program at the end of that session.</p>
 <p class="fine">This program supports your wellbeing. It does not replace medical or psychiatric care.</p>
 <div class="sig"><b>${esc(d.name)||'Your name'}</b><br><span class="note">${esc(d.title)||'Your title'}${d.contact?' · '+esc(d.contact):''}</span></div></article>`}
-function st8(){const L=lens(),M=msgs();return `<div class="kicker">Station 8 · Module 5</div><h1>Your Signature Pack</h1><p class="lead">You started with a list of certificates. Here is what you have now.</p>
+function st8(){const L=lens(),M=msgs(),DS=L.filled?depth():null;return `<div class="kicker">Station 8 · Module 5</div><h1>Your Signature Pack</h1><p class="lead">You started with a list of certificates. Here is what you have now.</p>
 <h2>Your Program One-Pager</h2><p>The page you send after a first session, or to a past client who asks for details. It is yours: it carries your name only.</p>
 ${F('signs','This program is for you if... (3 signs your client would recognise, one per line)','','area','You lie awake replaying the day\nYou snap at home and feel guilty after')}
 ${F('changes','What changes (2 or 3 lines, one per line)','Leave empty to use your Program Sheet.','area')}
@@ -419,24 +510,42 @@ ${AI('Write my One-Pager wording','p8','Gets you the "for you if" signs and "wha
 <div class="btns noprint"><button class="btn" id="pdf">Download as PDF</button><button class="btn ghost" data-copy="op">Copy One-Pager text</button></div>
 <p class="note">On a phone: tap Download, then choose "Save as PDF" in the print screen.</p>
 <h2>Everything in one place</h2>
-<div class="card"><h3 style="margin-top:0">Your line</h3><p>${esc(d.line||lineText())||'<i>Station 1</i>'}</p><h3>Your bio</h3><p>${esc(d.bio)||'<i>Station 1</i>'}</p><h3>Your first session</h3><p>${esc(d.fsName)||'<i>Station 2</i>'}${d.fsName?' · '+esc(d.fsLength)+' · '+rs(num('fsPrice')):''}</p><h3>Your Layer Lens™</h3><p>${L.filled?`Mind ${L.c.m} of ${L.n} · Emotion ${L.c.e} of ${L.n} · Energy ${L.c.n} of ${L.n} · Open weeks ${L.open.length}`:'<i>Station 4</i>'}</p><h3>Your next-step line</h3><p>${esc(d.nextline||nextLine())||'<i>Station 6</i>'}</p></div>
+<div class="card"><h3 style="margin-top:0">Your line</h3><p>${esc(d.line||lineText())||'<i>Station 1</i>'}</p><h3>Your bio</h3><p>${esc(d.bio)||'<i>Station 1</i>'}</p><h3>Your first session</h3><p>${esc(d.fsName)||'<i>Station 2</i>'}${d.fsName?' · '+esc(d.fsLength)+' · '+rs(num('fsPrice')):''}</p><h3>Your Layer Lens™</h3><p>${L.filled?`Mind ${L.c.m} of ${L.n} · Emotion ${L.c.e} of ${L.n} · Energy ${L.c.n} of ${L.n} · Open weeks ${L.open.length}`:'<i>Station 4</i>'}</p><h3>Your Signature Depth Score</h3><p>${L.filled?(()=>{const D2=depth();return `${D2.total} / 100 · ${D2.band}`})():'<i>Station 4</i>'}</p><h3>Your next-step line</h3><p>${esc(d.nextline||nextLine())||'<i>Station 6</i>'}</p></div>
 ${mcard()}
 <div class="btns noprint"><button class="btn ghost" id="txt">Download my whole pack (.txt)</button></div>
-<div class="card dark" style="margin-top:22px"><div class="kicker" style="color:#F3D27A">Your next step</div><h3>"You've got your one line, your first session, your program and your numbers. The next part is a method that carries a client through every week of that program, and a steady flow of people to fill it. That's what the NQH™ Healer Accelerator is for."</h3>${L.gaps?`<p>Your Layer Lens shows ${L.open.length} open week${L.open.length===1?'':'s'}${L.low.length?` and a ${L.low.map(k=>({m:'mind',e:'emotion',n:'energy'})[k]).join(' and ')} layer that stays mostly empty`:''}. That is exactly what we look at first on a Practitioner Readiness Call.</p>`:'<p>Bring your plan and your Layer Lens to a free Practitioner Readiness Call. We look at your practice, where you want it to go and what is in the way.</p>'}<p style="margin:0"><a class="btn gold" href="${CALL}-s8" target="_blank" rel="noopener">Book my free Readiness Call with Pankaj →</a></p></div>
+<div class="card dark" style="margin-top:22px"><div class="kicker" style="color:#F3D27A">Your next step</div><h3>"You've got your one line, your first session, your program and your numbers. The next part is a method that carries a client through every week of that program, and a steady flow of people to fill it. That's what the NQH™ Healer Accelerator is for."</h3>${DS&&DS.total<85?`<p>Your Signature Depth Score is ${DS.total} out of 100 (${DS.band.toLowerCase()}). That is exactly what we look at first on a Practitioner Readiness Call.</p>`:''}${L.gaps&&!DS?`<p>Your Layer Lens shows ${L.open.length} open week${L.open.length===1?'':'s'}${L.low.length?` and a ${L.low.map(k=>({m:'mind',e:'emotion',n:'energy'})[k]).join(' and ')} layer that stays mostly empty`:''}. That is exactly what we look at first on a Practitioner Readiness Call.</p>`:'<p>Bring your plan and your Layer Lens to a free Practitioner Readiness Call. We look at your practice, where you want it to go and what is in the way.</p>'}<p style="margin:0"><a class="btn gold" href="${CALL}-s8" target="_blank" rel="noopener">Book my free Readiness Call with Pankaj →</a></p></div>
 ${nextPrev()}`}
 
 /* ---------- AI prompts ---------- */
 const P={
  p1:()=>`I am a ${d.title||'healing practitioner'} trained in: ${d.trainings||'[my trainings]'}. People I have helped: ${d.helped||'[people]'}.\nMy draft line: "${lineText()||'[my line]'}"\n\nTell me in plain words if the person, the problem or the result is too vague. Then give me 3 sharper versions, each under 25 words, in the shape "I help [who] who are dealing with [problem] to [result]". Do not name any modality. Then write one Instagram bio under 150 characters from the best version: line 1 the promise, line 2 what they can book, line 3 how to begin.\n${RULES}`,
  p2:()=>`My one line: "${d.line||lineText()}".\nMy first paid session:\nName: ${d.fsName}\nProblem: ${d.fsProblem}\nThey walk out with: ${d.fsWalk}\nInside: ${d.fsSteps}\nNot inside: ${d.fsNot}\nLength and price: ${d.fsLength}, ₹${num('fsPrice')}\n\nTell me where it is trying to do too much, what belongs in a longer program instead, and whether the client would feel a real difference by the end. Then give me a tighter version with 3 to 5 steps.\n${RULES}`,
- p3:()=>`I am a ${d.title||'healing practitioner'} trained in: ${d.trainings||'[my trainings]'}. My line: "${d.line||lineText()}". My first session: ${d.fsName} (${d.fsProblem}).\nDraft a ${d.plen}-week 1:1 program with ${d.psess} sessions, using ONLY methods from my trainings. Write exactly one line per week in this format:\nWeek 1: [what happens] [Mind] [Emotion] [Energy]\nOnly add the tags that the session truly works on. Mind = thoughts and beliefs. Emotion = feelings held in the body. Energy = chakras and the energy field. If a week has no clear purpose, write "Not sure". Output only the ${d.plen} lines.\n${RULES}`,
- p4:()=>{const L=lens();return `Here is my ${L.n}-week program, with the layers each week works on:\n${L.W.map((w,i)=>`Week ${i+1}: ${w.t||'(empty)'} ${L.isOpen(w)?'[Open]':['m','e','n'].filter(k=>w[k]).map(k=>'['+({m:'Mind',e:'Emotion',n:'Energy'})[k]+']').join(' ')}`).join('\n')}\nCoverage: Mind ${L.c.m}, Emotion ${L.c.e}, Energy ${L.c.n} of ${L.n} weeks. Open weeks: ${L.open.join(', ')||'none'}.\n\nIn plain words: which weeks look vague or repeated, is there a reason behind the order, and what would a client likely feel around the open weeks? Do not suggest specific healing techniques or protocols. Keep it under 200 words.\n${RULES}`},
+ p3:()=>`I am a ${d.title||'healing practitioner'} trained in: ${d.trainings||'[my trainings]'}. My line: "${d.line||lineText()}". My first session: ${d.fsName} (${d.fsProblem}).\nDraft a ${d.plen}-week 1:1 program with ${d.psess} sessions, using ONLY methods from my trainings. Write exactly one line per week in this format:\nWeek 1: [what happens] | Tool: [the technique from my trainings] [Mind] [Emotion] [Energy]\nOnly add the tags that the session truly works on. Mind = thoughts and beliefs. Emotion = feelings held in the body. Energy = chakras and the energy field. If a week has no clear purpose, write "Not sure". Output only the ${d.plen} lines.\n${RULES}`,
+ p4:()=>{const D2=depth(),L=D2.L;return `Act as a strict senior supervisor who reviews 1:1 healing, therapy and coaching programs. I am a ${d.title||'healing practitioner'} trained in: ${d.trainings||'[my trainings]'}. My clients: ${d.who||'[who]'}, dealing with ${d.problem||'[problem]'}.
+Here is my ${L.n}-week program. Each line: what happens | technique | the layers I say it works on.
+${L.W.map((w,i)=>`Week ${i+1}: ${w.t||'(empty)'} | ${w.h||'no technique named'} | ${L.isOpen(w)?'Open':['m','e','n'].filter(k=>w[k]).map(k=>({m:'Mind',e:'Emotion',n:'Energy'})[k]).join(', ')}`).join('\n')}
+Mind = thoughts, beliefs and the story they tell themselves. Emotion = feelings held in the body. Energy = chakras and the energy field.
+My answers: order inside each session: ${['not answered','yes','partly','not yet'][d.dq[0]||0]}. Between-session practice: ${d.between||'not written'}. Plan for when the pattern returns: ${d.comeback||'not written'}. Before-and-after marker: ${d.marker||'not written'}. Repeatable step by step: ${['not answered','yes','partly','not yet'][d.dq[4]||0]}.
+
+Do this, in plain words, under 300 words:
+1. For every week where I say a layer is worked, check if the description and technique really work that layer. List the weeks where it is claimed but not shown.
+2. Rate out of 10, with one line of reason each: layer coverage, sequence and logic of the weeks, between-session holding, plan for when the pattern returns, measurable change, repeatability.
+3. Name my 3 biggest gaps, most important first.
+Be honest and do not soften. Do not recommend any course, brand or specific new technique, and do not write the fixes for me.
+${RULES}`},
+ p9:()=>{const L=lens(),i=Math.min(L.n-1,+d.planWeek||0),w=L.W[i]||blankWeek();return `Plan one session of my program in detail. I am a ${d.title||'healing practitioner'} trained ONLY in: ${d.trainings||'[my trainings]'}. Program: ${d.pname||'my program'} for ${d.who||'my clients'} dealing with ${d.problem||'[problem]'}, ${L.n} weeks.
+This is week ${i+1}. My note for it: "${w.t||'not planned yet'}". Technique I had in mind: ${w.h||'none named'}. Previous week: "${(L.W[i-1]||{}).t||'none'}". Next week: "${(L.W[i+1]||{}).t||'none'}".
+
+Write a ${d.smin||75}-minute session plan, minute by minute, with these parts: arrival and check-in, Mind work (thoughts and beliefs), Emotion work (feelings held in the body), Energy work (chakras and the energy field), integration, close, and one practice for the client to do before the next session.
+Use ONLY techniques from my trainings listed above. If my trainings have no suitable tool for a part, write "No tool in my trainings for this part" there. Do not invent or borrow techniques.
+End with: what the client should notice by the next session, and one question I can ask to check it.
+${RULES}`},
  p5:()=>{const L=lens();return `My ${L.n}-week program for ${d.who||'my clients'}:\n${L.W.map((w,i)=>`Week ${i+1}: ${w.t||'(open)'}`).join('\n')}\n\nGroup the weeks into 3, 4 or 5 stages. For each stage give: a plain name of one or two words, the weeks, and one line on what changes for the client in their own words. Then suggest 3 warm, simple names for the whole method, like "The Calm Within Method". Do not use the words quantum, NQH or chakra in the names.\n${RULES}`},
  p6:()=>`Practise with me. I am a ${d.title||'practitioner'}. My first session is "${d.fsName||'[first session]'}". My program is "${d.pname||'[program]'}": ${d.plen} weeks, ${d.psess} sessions, ₹${num('pprice')}. My next-step line: "${d.nextline||nextLine()}".\n\nPlay my client at the end of a first session. Ask me, one message at a time: what happens next, how the program works, what it costs. Then say "Let me think about it" once. Wait for my reply each time. After the last turn, tell me plainly whether I sounded calm and clear, or rushed and apologetic, and whether I offered a discount nobody asked for. Keep your client messages short and natural.`,
  p8:()=>`My program "${d.pname}" (${d.method}) is for: ${d.who}, dealing with ${d.problem}. The change they can expect: ${d.pchange}.\nWrite: (1) three short "This program is for you if..." signs that my client would recognise in their daily life, one line each, starting with "You"; (2) three short "What changes" lines in the client's words. No medical promises, no guarantees. Output only the 6 lines under the two headings.\n${RULES}`,
 };
-function runAI(id,to){const p=P[id]();if(to==='gpt'){copyText(p,true);window.open('https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener')}else copyText(p)}
-async function copyText(t,quiet){try{await navigator.clipboard.writeText(t);if(!quiet)toast('Copied. Paste it into your AI chat.');else toast('Opening ChatGPT. The prompt is also copied, in case you need to paste it.')}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();try{document.execCommand('copy');toast('Copied.')}catch(_){toast('Copy did not work. Open "See the prompt" and copy it by hand.')}a.remove()}}
+function runAI(id,to){const p=P[id]();if(to==='gpt'){copyText(p,true);window.open('https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener')}else if(to==='claude'){copyText(p,true);window.open('https://claude.ai/new?q='+encodeURIComponent(p),'_blank','noopener')}else copyText(p)}
+async function copyText(t,quiet){try{await navigator.clipboard.writeText(t);if(!quiet)toast('Copied. Paste it into your AI chat.');else toast('Opening your AI. The prompt is also copied, in case you need to paste it.')}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();try{document.execCommand('copy');toast('Copied.')}catch(_){toast('Copy did not work. Open "See the prompt" and copy it by hand.')}a.remove()}}
 
 /* ---------- render + bind ---------- */
 function stationDone(i){
@@ -461,22 +570,27 @@ function live(){updateNav();if(d.stage===1&&$('#linePrev'))$('#linePrev').textCo
  if(d.stage===6&&$('#nlPrev')){$('#nlPrev').textContent=nextLine()||'Your next-step line appears here.';$('#scr').textContent=msgs().script}
  if(d.stage===7&&$('#mathOut'))$('#mathOut').innerHTML=mathOut(math());
  if(d.stage===8&&$('#printArea'))$('#printArea').innerHTML=onepager();
+ if(d.stage===4&&$('#depthOut')){const D2=depth();$('#depthOut').innerHTML=scoreCard(D2);$('#nqhOut').innerHTML=nqhCard(D2)}
  document.querySelectorAll('pre[id^=pv-]').forEach(p=>{const id=p.id.slice(3);try{p.textContent=P[id]()}catch(e){}})}
 function bind(){
  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{d.stage=+b.dataset.go;render();window.scrollTo({top:0})});
  document.querySelectorAll('[data-k]').forEach(el=>{const h=()=>{const k=el.dataset.k;d[k]=(typeof D[k]==='number')?Math.max(0,Number(el.value)||0):el.value;save();if(k==='plen'){render();return}live()};el.addEventListener('input',h);el.addEventListener('change',h)});
  document.querySelectorAll('[data-door]').forEach(el=>el.onchange=()=>{d.door[+el.dataset.door]=el.checked;$('#doorScore').textContent=doorScore()+' of 5';save()});
  document.querySelectorAll('[data-wk]').forEach(el=>el.addEventListener('input',()=>{d.weeks[+el.dataset.wk].t=el.value;save()}));
+ document.querySelectorAll('[data-wh]').forEach(el=>el.addEventListener('input',()=>{d.weeks[+el.dataset.wh].h=el.value;save()}));
+ document.querySelectorAll('[data-dq]').forEach(b=>b.onclick=()=>{const[i,v]=b.dataset.dq.split(':').map(Number);d.dq[i]=v;save();b.parentElement.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));const o=$('#depthOut');if(o)o.innerHTML=scoreCard(depth());const q=$('#nqhOut');if(q)q.innerHTML=nqhCard(depth())});
+ if($('#planWk'))$('#planWk').onchange=e=>{d.planWeek=+e.target.value;save();live()};
  document.querySelectorAll('[data-chip]').forEach(b=>b.onclick=()=>{const[i,k]=b.dataset.chip.split(':');const w=d.weeks[+i];w[k]=!w[k];if(k==='x'&&w.x){w.m=w.e=w.n=false}if(k!=='x'&&w[k])w.x=false;save();b.parentElement.querySelectorAll('.chip').forEach(c=>{const kk=c.classList.contains('m')?'m':c.classList.contains('e')?'e':c.classList.contains('n')?'n':'x';c.classList.toggle('on',!!w[kk])})});
  document.querySelectorAll('[data-st]').forEach(el=>el.addEventListener('input',()=>{const[i,k]=el.dataset.st.split(':');d.stages[+i][k]=el.value;save();live()}));
  document.querySelectorAll('[data-ai]').forEach(b=>b.onclick=()=>runAI(b.dataset.ai,b.dataset.to));
  document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>{const k=b.dataset.copy;copyText(k==='op'?($('#op')?$('#op').innerText:''):msgs()[k])});
- if($('#wkApply'))$('#wkApply').onclick=()=>{const t=$('#wkPaste').value;let n=0;t.split('\n').forEach(line=>{const m=line.match(/week\s*(\d+)\s*[:.\-)]\s*(.*)/i);if(!m)return;const i=+m[1]-1;if(i<0||i>11)return;let s=m[2];const w=blankWeek();w.m=/\[\s*mind\s*\]/i.test(s);w.e=/\[\s*emotion\s*\]/i.test(s);w.n=/\[\s*energy\s*\]/i.test(s);s=s.replace(/\[\s*(mind|emotion|energy|open)\s*\]/ig,'').replace(/\*\*/g,'').trim();w.x=/^not sure/i.test(s)||(!w.m&&!w.e&&!w.n);w.t=s;d.weeks[i]=w;n++});if(n){save();render();toast(n+' weeks filled. Check every line, it is your program.')}else toast('No lines starting with "Week 1:" were found.')};
+ if($('#wkApply'))$('#wkApply').onclick=()=>{const t=$('#wkPaste').value;let n=0;t.split('\n').forEach(line=>{const m=line.match(/week\s*(\d+)\s*[:.\-)]\s*(.*)/i);if(!m)return;const i=+m[1]-1;if(i<0||i>11)return;let s=m[2];const w=blankWeek();w.m=/\[\s*mind\s*\]/i.test(s);w.e=/\[\s*emotion\s*\]/i.test(s);w.n=/\[\s*energy\s*\]/i.test(s);s=s.replace(/\[\s*(mind|emotion|energy|open)\s*\]/ig,'').replace(/\*\*/g,'').trim();const tp=s.split(/\|\s*(?:tool|technique)\s*:/i);if(tp.length>1){s=tp[0].trim();w.h=tp.slice(1).join(' ').trim()}w.x=/^not sure/i.test(s)||(!w.m&&!w.e&&!w.n);w.t=s;d.weeks[i]=w;n++});if(n){save();render();toast(n+' weeks filled. Check every line, it is your program.')}else toast('No lines starting with "Week 1:" were found.')};
  if($('#pdf'))$('#pdf').onclick=()=>window.print();
  if($('#txt'))$('#txt').onclick=()=>download('My Signature Pack.txt',packText());
 }
 function packText(){const L=lens(),M=msgs(),S=stagesUsed();return [`MY SIGNATURE PACK · ${d.name}`,'',`MY LINE\n${d.line||lineText()}`,`MY BIO\n${d.bio}`,`MY FIRST SESSION\n${d.fsName} · ${d.fsLength} · ${rs(num('fsPrice'))}\nHelps with: ${d.fsProblem}\nThey walk out with: ${d.fsWalk}\nInside:\n${d.fsSteps}\nNot inside: ${d.fsNot}`,
-`MY WEEK MAP\n${L.W.map((w,i)=>`Week ${i+1}: ${w.t} ${L.isOpen(w)?'[Open]':['m','e','n'].filter(k=>w[k]).map(k=>'['+({m:'Mind',e:'Emotion',n:'Energy'})[k]+']').join(' ')}`).join('\n')}`,
+`MY WEEK MAP\n${L.W.map((w,i)=>`Week ${i+1}: ${w.t}${w.h?' | '+w.h:''} ${L.isOpen(w)?'[Open]':['m','e','n'].filter(k=>w[k]).map(k=>'['+({m:'Mind',e:'Emotion',n:'Energy'})[k]+']').join(' ')}`).join('\n')}`,
+`MY SIGNATURE DEPTH SCORE\n${L.filled?(()=>{const D2=depth();return D2.total+' / 100 · '+D2.band+'\n'+D2.parts.map(p=>p.t+': '+p.s+'/'+p.of).join('\n')})():'Not run yet'}`,
 `MY LAYER LENS\nMind ${L.c.m} of ${L.n} · Emotion ${L.c.e} of ${L.n} · Energy ${L.c.n} of ${L.n} · Open weeks: ${L.open.join(', ')||'none'}\n${L.notes.join('\n')}`,
 `MY SIGNATURE METHOD: ${d.method}\n${S.map((s,i)=>`${i+1}. ${s.n} (weeks ${s.w}): ${s.c}`).join('\n')}`,
 `MY PROGRAM\n${d.pname} · ${d.plen} weeks · ${d.psess} sessions · ${rs(num('pprice'))}\nChange: ${d.pchange}\nIncluded:\n${d.pincl}\nNot included: ${d.pnot}\nSupport limits: ${d.plimits}\nMaximum clients at once: ${d.pmax}`,
@@ -488,10 +602,11 @@ function download(name,body,type='text/plain'){const a=document.createElement('a
 const EX={name:'Ritu (example)',title:'Reiki and EFT practitioner',contact:'+91 90000 00000',trainings:'Reiki Level 2, EFT practitioner',helped:'Mothers from my society, two colleagues, my sister. Mostly women who cannot switch off at night.',who:'working mothers in their 30s',problem:'a mind that keeps racing at night',result:'sleep better and feel calmer at home',line:'I help working mothers in their 30s whose mind keeps racing at night to sleep better and feel calmer at home.',bio:'Helping working mothers sleep better and feel calmer at home.\nBook the Calm Night Session.\nDM "CALM" to begin.',
  fsName:'The Calm Night Session',fsProblem:'lying awake replaying the day',fsWalk:'A 10-minute wind-down practice, recorded as a voice note, and a clear picture of what keeps her awake',fsSteps:'What her nights look like right now\nA short guided release for the day\'s tension\nLearning the 10-minute practice\nA simple 2-week practice plan',fsNot:'Working on why the worry started. That is the program.',fsLength:'75 minutes',fsPrice:1500,fsFormat:'Online 1:1',door:[true,true,true,true,true],
  question:'This felt so good. How do I make it last?',plen:12,psess:8,
- weeks:[{t:'Intake, Reiki to settle',n:true},{t:'EFT on bedtime worry',e:true},{t:'EFT on work stress',e:true},{t:'Reiki',n:true},{t:'See what comes up',x:true},{t:'EFT on guilt about work',e:true},{t:'Reiki and practice review',n:true},{t:'Not sure',x:true},{t:'Not sure',x:true},{t:'Talk about the "good mother" pressure',m:true,e:true},{t:'Not sure',x:true},{t:'Review and close',m:true}].map(w=>({...blankWeek(),...w})),
+ weeks:[{t:'Intake, Reiki to settle',h:'Reiki full-body session',n:true},{t:'EFT on bedtime worry',h:'EFT tapping',e:true,n:true},{t:'EFT on work stress',h:'EFT tapping',e:true},{t:'Reiki',h:'Reiki full-body session',n:true,m:true},{t:'See what comes up',x:true},{t:'EFT on guilt about work',h:'EFT tapping',e:true},{t:'Reiki and practice review',h:'Reiki full-body session',n:true},{t:'Not sure',x:true},{t:'Not sure',x:true},{t:'Talk about the "good mother" pressure',h:'talk',m:true,e:true},{t:'Not sure',x:true},{t:'Review and close',m:true}].map(w=>({...blankWeek(),...w})),
  stages:[{n:'Settle',w:'1 to 2',c:'Her nights feel quieter and she has a practice she trusts'},{n:'Understand',w:'3 to 5',c:'She sees what sets the worry off'},{n:'Release',w:'6 to 8',c:'The old guilt and pressure lose their grip'},{n:'Rebuild',w:'9 to 11',c:'A new way of seeing herself as a mother'},{n:'Carry Forward',w:'12',c:'A plan she can keep using on her own'}],
  method:'The Calm Within Method',pname:'Calm Within, a 12-week program',pchange:'Evenings that feel calmer at home\nSleep that comes more easily\nLess guilt about not doing enough',pincl:'8 online 1:1 sessions of 60 minutes\nPersonal practice audios\nA weekly practice log\nOne WhatsApp check-in a week',pnot:'Unlimited calls or emergency support',plimits:'One WhatsApp check-in a week, replies within 2 working days',pmax:6,pprice:25000,
  after:'a 10-minute practice that helps you fall asleep',still:'the worry that keeps coming back during the day, and where it started',takes:'feeling calm at home without needing the practice every night',nextline:"You've got a 10-minute practice that helps you fall asleep. The next part is the worry that keeps coming back during the day, and where it started. That's what Calm Within is for.",
+ dq:[2,2,3,3,2],between:'Listen to the Reiki audio when she can',comeback:'',marker:'',planWeek:4,
  signs:'You lie awake replaying the day long after the house is quiet\nYou snap at home and feel guilty about it afterwards\nYou have tried apps and tips, and the worry still comes back',changes:''};
 
 /* ---------- start ---------- */
