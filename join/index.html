@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>From Sessions to Signature™ · Build Your 2-Offer Healing Practice for ₹499 · Miindtraa</title>
-<meta name="description" content="From Sessions to Signature™ by Miindtraa. Turn loose ₹500–₹1,500 sessions into one Paid First Session and a ₹25,000–₹45,000 Signature Program in 2 hours.">
+<title>From Sessions to Signature™ · The AI Practice Studio for Healers, Therapists &amp; Coaches · ₹499 · Miindtraa</title>
+<meta name="description" content="Use AI to become the healer your clients stay with. From Sessions to Signature™ by Miindtraa: an AI practice studio that checks your sessions across Mind, Emotion and Energy, plus one Paid First Session and a ₹25,000+ Signature Program in about 2 hours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -849,6 +849,39 @@ body{padding-bottom:84px}
 .founders-photo-row figure:not(:first-child){display:none}
 .founders-photo-row figure:first-child img{height:auto;aspect-ratio:1/1;object-position:center 30%}
 }
+
+/* ===== Desktop layout (Dec 2026): use the full screen ===== */
+.hero-grid{display:grid;gap:26px;align-items:center}
+.ai-hero-card{background:linear-gradient(160deg,#23133D,#4A0D80);color:#fff;border-radius:22px;padding:22px;text-align:left;box-shadow:0 18px 44px rgba(35,19,61,.25);border:1px solid rgba(243,201,105,.35);max-width:520px;margin:0 auto;width:100%}
+.ai-hero-card .k{font-size:11px;font-weight:800;letter-spacing:1.6px;color:var(--gold-bright);text-transform:uppercase}
+.ai-hero-card .sc{display:flex;align-items:baseline;gap:8px;margin:8px 0 2px}
+.ai-hero-card .sc b{font-family:Georgia,serif;font-size:52px;line-height:1;color:var(--gold-bright)}
+.ai-hero-card .sc span{color:#DDD0F0;font-size:16px}
+.ai-hero-card .band{font-weight:700;font-size:16px;margin-bottom:10px}
+.ai-hero-card .ln{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;color:#EDE4F8}
+.ai-hero-card .ln b{color:var(--gold-bright);white-space:nowrap}
+.ai-hero-card .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ai-hero-card .chips span{background:rgba(243,201,105,.14);border:1px solid rgba(243,201,105,.45);color:#FBE7B5;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:700}
+.ai-hero-card .ex{font-size:11.5px;color:#BFAEDB;margin-top:10px}
+.hero h1 span.grad{display:block;font-size:.6em;line-height:1.2;margin-top:12px}
+.hero-ai-line{font-weight:800;color:var(--purple);font-size:clamp(15px,1.6vw,18px);margin:0 0 6px;letter-spacing:.2px}
+@media (min-width:1024px){
+  .hero .hero-center{max-width:1240px}
+  .hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:56px;text-align:left}
+  .hero-grid .lead{margin-left:0;margin-right:0;max-width:none}
+  .hero-grid .hero-presenter{margin:0 0 14px;justify-content:flex-start}
+  .hero-grid .hero-early-cta{margin:8px 0 0}
+  .hero-grid .ai-hero-card{margin:0 0 0 auto}
+  .hero h1{font-size:clamp(40px,3.6vw,58px)}
+  .transformer{margin-top:34px}
+}
+@media (min-width:1100px){
+  .wrap{max-width:1240px}
+  .wrap-sm{max-width:980px}
+  .sec-head{max-width:900px}
+}
+@media (min-width:1500px){ body{zoom:1.12} }
+@media (min-width:1900px){ body{zoom:1.25} }
 </style>
 </head>
 <body>
@@ -861,6 +894,7 @@ body{padding-bottom:84px}
       <div>miindtraa<small>From Sessions to Signature™</small></div>
     </a>
     <nav class="top-nav">
+      <a class="nav-link" href="#ai-studio">AI Studio</a>
       <a class="nav-link" href="#why-stall">Why Sessions Stall</a>
       <a class="nav-link" href="#studio-demo">Try Layer Lens™</a>
       <a class="nav-link" href="#math-sim">Income Math</a>
@@ -874,24 +908,39 @@ body{padding-bottom:84px}
   <!-- HERO SECTION WITH REAL-TIME PRACTICE TRANSFORMER -->
   <section class="hero">
     <div class="wrap hero-center">
+     <div class="hero-grid">
+      <div class="hero-copy">
       <div class="pill-badge">
         <span class="pill-dot"></span>
-        <span><b>AI-Powered</b> · For Healers, Therapists &amp; Coaches With Multiple Certifications</span>
+        <span><b>AI Practice Studio</b> · For Healers, Therapists &amp; Coaches</span>
       </div>
 
-      <h1>From Sessions to Signature™:<br><span class="grad">Turn Loose ₹1,000 Sessions Into a ₹25,000+ Signature Program</span></h1>
+      <h1><span class="ai-tag" style="font-size:.38em;padding:5px 12px;vertical-align:.35em">AI</span> Use AI to become the healer your clients stay with.<br><span class="grad">Turn loose ₹1,000 sessions into a ₹25,000+ Signature Program.</span></h1>
 
-      <p class="lead">Your training is real. What most healers have never been shown is how a new client starts with them and why that client continues. In about 2 hours, build <b>one Paid First Session</b> that turns a stranger into a paying client, and <b>one 6 to 12 week Signature Program</b> that gives the deeper work the weeks it needs.</p>
-      <p class="lead" style="margin-top:-6px"><span class="ai-tag">AI</span>Comes with <b>Signature Studio™</b>, an AI practice studio built for healers by two counselling psychologists. It reads your program across Mind, Emotion and Energy, scores how deep your method really goes, and plans any session with AI.</p>
+      <p class="lead">Business coaches teach you to market your sessions. We use AI to help you get better at the sessions themselves. In about 2 hours you build <b>one Paid First Session</b> and <b>one 6 to 12 week Signature Program</b>, while <b>Signature Studio™</b> checks every week across Mind, Emotion and Energy, scores how deep your method goes and plans any session with you.</p>
+      <p class="hero-ai-line">Built by two counselling psychologists who created NQH™. Not another business-coach kit.</p>
 
       <div class="hero-presenter" aria-label="Presented by Pankaj S. Nikam">
         <img src="assets/pankaj_portrait.jpg" alt="Pankaj S. Nikam, creator of Sessions to Signature" width="68" height="68">
         <p><b>Guided by Pankaj S. Nikam</b><br>Co-creator of NQH™ with Dr. Amaey A. Parekh · Miindtraa</p>
       </div>
       <a class="btn hero-early-cta" href="#checkout" data-checkout>
-        <span>Get Your 2-Offer Kit · ₹499 →</span>
-        <small>5 modules + Signature Studio + practice plan</small>
+        <span>Get the AI Studio + Kit · ₹499 →</span>
+        <small>5 modules + AI Signature Studio + practice plan</small>
       </a>
+      </div>
+      <div class="ai-hero-card" aria-label="Example of the Signature Studio AI tools">
+        <div class="k">Signature Studio™ · Station 4</div>
+        <div class="sc"><b>51</b><span>/ 100 Signature Depth Score</span></div>
+        <div class="band">A plan, not yet a method</div>
+        <div class="ln"><span>Layers covered: Mind, Emotion, Energy</span><b>20 / 20</b></div>
+        <div class="ln"><span>Layers shown, not just tapped</span><b>1 / 20</b></div>
+        <div class="ln"><span>A named technique every week</span><b>0 / 10</b></div>
+        <div class="ln"><span>A plan for when the pattern returns</span><b>5 / 9</b></div>
+        <div class="chips"><span>AI Supervisor Review</span><span>AI Session Planner</span><span>AI Price Practice</span></div>
+        <div class="ex">Example result for a healer who tapped all three layers on every week without naming how. Your score comes from your own program.</div>
+      </div>
+     </div>
 
       <!-- INTERACTIVE BEFORE -> AFTER PRACTICE TRANSFORMER -->
       <div class="transformer">
@@ -976,6 +1025,34 @@ body{padding-bottom:84px}
       <span class="marquee-item">◆ <b>Bonus:</b> Free 45-Min Practitioner Readiness Call Invite</span>
     </div>
   </div>
+
+  <!-- SECTION: AI PRACTICE STUDIO VS BUSINESS-COACH KITS -->
+  <section id="ai-studio">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Not Another Business-Coach Kit</span>
+        <h2>Most kits fix your marketing. This one starts with your sessions, and puts AI to work on them.</h2>
+        <p style="color:var(--muted)">Funnels, content and sales scripts help only when the work inside your sessions holds up for 6 to 12 weeks. Signature Studio™ checks that first, with AI tools written specifically for healers.</p>
+      </div>
+      <div class="ai-grid">
+        <div class="ai-card"><div class="k">Station 4 · Built-in check</div><h3>Signature Depth Score</h3><p>Tapping "Mind, Emotion, Energy" on every week is easy. The Studio checks each tap against what you actually wrote and the technique you named, then asks five supervisor-level questions. You get a score out of 100 and the exact gaps behind it.</p></div>
+        <div class="ai-card"><div class="k"><span class="ai-tag">AI</span>AI Supervisor Review</div><h3>A strict second opinion on your program</h3><p>One tap sends your whole Week Map to ChatGPT or Claude with a prompt that makes AI review it like a senior supervisor: weeks where a layer is claimed but not shown, six areas rated out of 10, and your three biggest gaps.</p></div>
+        <div class="ai-card"><div class="k"><span class="ai-tag">AI</span>AI Session Planner</div><h3>Plan any week, minute by minute</h3><p>Pick a week. AI drafts the full session: check-in, mind work, emotion work, energy work, integration and a practice for the client before the next session. It uses only the techniques you are trained in, and tells you plainly where your trainings have no tool.</p></div>
+        <div class="ai-card"><div class="k"><span class="ai-tag">AI</span>Station 6</div><h3>Practise your price with an AI client</h3><p>AI plays your client at the end of a first session, asks the price and says "let me think about it". Then it tells you if you sounded calm and clear, or rushed and apologetic.</p></div>
+      </div>
+      <table class="vs-table">
+        <thead><tr><th></th><th>A typical business-coach kit</th><th class="us">From Sessions to Signature™</th></tr></thead>
+        <tbody>
+          <tr><td class="row">Built by</td><td>Marketing and business coaches</td><td class="us">Two counselling psychologists who practise, and created NQH™</td></tr>
+          <tr><td class="row">Looks at</td><td>Your funnel, content and sales calls</td><td class="us">Your sessions first: what each week works on across Mind, Emotion and Energy</td></tr>
+          <tr><td class="row">You get</td><td>PDFs, templates and scripts</td><td class="us">An AI practice studio that reads your own program and scores it</td></tr>
+          <tr><td class="row">AI</td><td>"Use ChatGPT for your captions" tips</td><td class="us">Expert prompts written for healers, with your answers inside: supervisor review, session planner, price practice</td></tr>
+          <tr><td class="row">You finish with</td><td>A better-looking offer around the same sessions</td><td class="us">Two offers, a named method, and an honest score of how deep that method goes</td></tr>
+        </tbody>
+      </table>
+      <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:12px">Works with the free plan of ChatGPT, Claude or Gemini. Your answers stay on your device. The Studio supports your planning; it does not diagnose clients or replace your professional judgement.</p>
+    </div>
+  </section>
 
   <!-- SECTION: WHY HEALING PRACTICES STALL + WHATSAPP RELAPSE SIMULATION -->
   <section id="why-stall">
@@ -1107,34 +1184,6 @@ body{padding-bottom:84px}
   </section>
 
   <!-- INTERACTIVE SESSION MATH SLIDER SIMULATOR -->
-  <!-- SECTION: AI PRACTICE STUDIO VS BUSINESS-COACH KITS -->
-  <section id="ai-studio">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="kicker">Not Another Business-Coach Kit</span>
-        <h2>Most kits fix your marketing. This one starts with your sessions, and puts AI to work on them.</h2>
-        <p style="color:var(--muted)">Funnels, content and sales scripts help only when the work inside your sessions holds up for 6 to 12 weeks. Signature Studio™ checks that first, with AI tools written specifically for healers.</p>
-      </div>
-      <div class="ai-grid">
-        <div class="ai-card"><div class="k">Station 4 · Built-in check</div><h3>Signature Depth Score</h3><p>Tapping "Mind, Emotion, Energy" on every week is easy. The Studio checks each tap against what you actually wrote and the technique you named, then asks five supervisor-level questions. You get a score out of 100 and the exact gaps behind it.</p></div>
-        <div class="ai-card"><div class="k"><span class="ai-tag">AI</span>AI Supervisor Review</div><h3>A strict second opinion on your program</h3><p>One tap sends your whole Week Map to ChatGPT or Claude with a prompt that makes AI review it like a senior supervisor: weeks where a layer is claimed but not shown, six areas rated out of 10, and your three biggest gaps.</p></div>
-        <div class="ai-card"><div class="k"><span class="ai-tag">AI</span>AI Session Planner</div><h3>Plan any week, minute by minute</h3><p>Pick a week. AI drafts the full session: check-in, mind work, emotion work, energy work, integration and a practice for the client before the next session. It uses only the techniques you are trained in, and tells you plainly where your trainings have no tool.</p></div>
-        <div class="ai-card"><div class="k"><span class="ai-tag">AI</span>Station 6</div><h3>Practise your price with an AI client</h3><p>AI plays your client at the end of a first session, asks the price and says "let me think about it". Then it tells you if you sounded calm and clear, or rushed and apologetic.</p></div>
-      </div>
-      <table class="vs-table">
-        <thead><tr><th></th><th>A typical business-coach kit</th><th class="us">From Sessions to Signature™</th></tr></thead>
-        <tbody>
-          <tr><td class="row">Built by</td><td>Marketing and business coaches</td><td class="us">Two counselling psychologists who practise, and created NQH™</td></tr>
-          <tr><td class="row">Looks at</td><td>Your funnel, content and sales calls</td><td class="us">Your sessions first: what each week works on across Mind, Emotion and Energy</td></tr>
-          <tr><td class="row">You get</td><td>PDFs, templates and scripts</td><td class="us">An AI practice studio that reads your own program and scores it</td></tr>
-          <tr><td class="row">AI</td><td>"Use ChatGPT for your captions" tips</td><td class="us">Expert prompts written for healers, with your answers inside: supervisor review, session planner, price practice</td></tr>
-          <tr><td class="row">You finish with</td><td>A better-looking offer around the same sessions</td><td class="us">Two offers, a named method, and an honest score of how deep that method goes</td></tr>
-        </tbody>
-      </table>
-      <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:12px">Works with the free plan of ChatGPT, Claude or Gemini. Your answers stay on your device. The Studio supports your planning; it does not diagnose clients or replace your professional judgement.</p>
-    </div>
-  </section>
-
   <section class="alt" id="math-sim">
     <div class="wrap">
       <div class="sec-head">
@@ -1457,8 +1506,8 @@ body{padding-bottom:84px}
 <div class="sticky-bar">
   <div class="wrap">
     <div class="st-left">
-      <strong>Sessions to Signature™ Kit + Studio App</strong>
-      <span>5 Modules · 21 Visual Diagrams · Live Layer Lens™ · Client One-Pager PDF</span>
+      <strong>Sessions to Signature™ Kit + AI Studio</strong>
+      <span>AI Studio · 5 Modules · Layer Lens™ &amp; Depth Score · Client One-Pager PDF</span>
     </div>
     <a class="sticky-cta" href="#checkout" data-checkout>Get Instant Access · ₹499 →</a>
   </div>
