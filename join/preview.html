@@ -984,6 +984,45 @@ footer{padding-bottom:96px}
 }
 @media (min-width:1500px){ body{zoom:1.12} }
 @media (min-width:1900px){ body{zoom:1.25} }
+
+/* proof strip right after hero */
+.proof-top{padding-top:48px;padding-bottom:40px;background:#fff}
+.pt-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.pt-card{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 22px rgba(35,19,61,.06)}
+.pt-card img{display:block;width:100%;height:auto;aspect-ratio:1/0.92;object-fit:cover;object-position:top;background:#EFE8F7}
+.pt-card.dark img{object-fit:contain;object-position:center;background:#3A1670}
+.pt-card figcaption{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px}
+.pt-card figcaption b{font-family:'Fraunces',Georgia,serif;font-size:17px;color:var(--indigo);line-height:1.25}
+.pt-price{align-self:flex-start;font-size:12px;font-weight:800;color:#784F04;background:var(--gold-soft);border:1px solid #EBD9A9;border-radius:999px;padding:2px 10px}
+.pt-quote{font-size:13.5px;font-style:italic;color:var(--ink)}
+.pt-who{font-size:12.5px;color:var(--muted)}
+.signed-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:18px}
+.sr-lbl{font-size:13px;font-weight:700;color:var(--muted)}
+.signed-row a{font-size:13px;font-weight:700;color:var(--good);background:var(--good-bg);border:1px solid #BFE3CF;border-radius:999px;padding:4px 12px;text-decoration:none}
+.pt-note{text-align:center;font-size:12px;color:var(--muted);margin:10px 0 0}
+.cost-line{max-width:760px;margin:22px auto 0;background:var(--bad-bg);border:1px solid #F5C9D4;border-left:4px solid var(--pink);border-radius:12px;padding:12px 16px;font-size:15px;color:#5B1A2E}
+.shot-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin:4px 0 6px}
+.shot-row figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 8px 22px rgba(35,19,61,.06)}
+.shot-row img{display:block;width:100%;height:auto;border-radius:10px}
+.shot-row figure:first-child img{max-width:460px;margin:0 auto}
+.shot-row figure:last-child img{max-height:330px;object-fit:cover;object-position:top;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.shot-row figcaption{font-size:13px;font-weight:700;color:var(--indigo);margin-top:10px}
+.shot-note{text-align:center;font-size:12px;color:var(--muted);margin:6px 0 18px}
+.tour-img{display:block;width:100%;max-width:420px;margin:14px auto 0;border-radius:12px;max-height:420px;object-fit:cover;object-position:top;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.steps3{list-style:none;counter-reset:st;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0;margin:0 auto 26px;max-width:900px}
+.steps3 li{counter-increment:st;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 56px;position:relative}
+.steps3 li:before{content:counter(st);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--purple);color:#fff;font-weight:800;display:grid;place-items:center;font-size:14px}
+.steps3 b{display:block;color:var(--indigo)}
+.steps3 span{font-size:14px;color:var(--muted)}
+.final-head{text-align:center;margin-top:36px}
+.final-head h2{max-width:720px;margin:0 auto}
+figure img[src*="founders_together"],figure img[src*="-gold-"]{background:#EFE8F7}
+@media(max-width:760px){
+  .pt-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -18px;padding:0 18px 6px}
+  .pt-card{flex:0 0 80%;scroll-snap-align:center}
+  .shot-row{grid-template-columns:1fr}
+  .steps3{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -996,6 +1035,7 @@ footer{padding-bottom:96px}
       <div>miindtraa<small>From Sessions to Signature™</small></div>
     </a>
     <nav class="top-nav">
+      <a class="nav-link" href="#results">Results</a>
       <a class="nav-link" href="#why-stall">The Problem</a>
       <a class="nav-link" href="#shift">The Fix</a>
       <a class="nav-link" href="#ai-studio">AI Studio</a>
@@ -1018,7 +1058,7 @@ footer{padding-bottom:96px}
 
       <h1>Stop Selling Loose ₹1,000 Sessions.<br><span class="grad big">Build a ₹25,000+ Signature Program Your Clients Actually Finish.</span></h1>
 
-      <p class="lead">A 2-hour planning kit + <b>AI Practice Studio</b> built by two counselling psychologists, so your offer is clear and your sessions hold up from Week 1 to Week 12.</p>
+      <p class="lead"><b>No pushy selling. No new certification.</b> A 2-hour planning kit + <b>AI Practice Studio</b> built by two counselling psychologists, so your offer is clear and your sessions hold up from Week 1 to Week 12.</p>
       <div class="hero-chips"><span>⏱ <b>Finish in about 2 hours</b></span><span>🎯 <b>1 Paid First Session + 1 Signature Program</b></span><span>🤖 <b>AI checks every week of your method</b></span></div>
       <div class="offer-ticker" aria-live="polite"><span class="lbl">Your 2 offers could be…</span><span id="tickBody"><span class="who">Reiki &amp; EFT healer</span> <span class="o">The Calm Night Session</span> + <span class="o2">12-Week Calm Within Method</span></span></div>
 
@@ -1050,29 +1090,25 @@ footer{padding-bottom:96px}
   </section>
 
   <!-- INFINITE ANIMATED MARQUEE RIBBON -->
-  <div class="marquee-wrap" aria-hidden="true">
-    <div class="marquee-track">
-      <span class="marquee-item">◆ <b>Module 1:</b> Write Your One-Line Answer</span>
-      <span class="marquee-item">◆ <b>Module 2:</b> Design Your Paid First Session</span>
-      <span class="marquee-item">◆ <b>Module 3:</b> Run the Layer Lens™ Across Mind, Emotion &amp; Energy</span>
-      <span class="marquee-item">◆ <b>Station 4:</b> Get Your Signature Depth Score</span>
-      <span class="marquee-item">◆ <b>AI:</b> Supervisor Review + Session Planner</span>
-      <span class="marquee-item">◆ <b>Station 5:</b> Generate Your Signature Method Card</span>
-      <span class="marquee-item">◆ <b>Station 6:</b> Practise Saying Your Price With an AI Client</span>
-      <span class="marquee-item">◆ <b>Station 8:</b> Download Your White-Label Client One-Pager PDF</span>
-      <span class="marquee-item">◆ <b>Bonus:</b> Free 45-Min Practitioner Readiness Call Invite</span>
-      <!-- Duplicate for seamless loop -->
-      <span class="marquee-item">◆ <b>Module 1:</b> Write Your One-Line Answer</span>
-      <span class="marquee-item">◆ <b>Module 2:</b> Design Your Paid First Session</span>
-      <span class="marquee-item">◆ <b>Module 3:</b> Run the Layer Lens™ Across Mind, Emotion &amp; Energy</span>
-      <span class="marquee-item">◆ <b>Station 4:</b> Get Your Signature Depth Score</span>
-      <span class="marquee-item">◆ <b>AI:</b> Supervisor Review + Session Planner</span>
-      <span class="marquee-item">◆ <b>Station 5:</b> Generate Your Signature Method Card</span>
-      <span class="marquee-item">◆ <b>Station 6:</b> Practise Saying Your Price With an AI Client</span>
-      <span class="marquee-item">◆ <b>Station 8:</b> Download Your White-Label Client One-Pager PDF</span>
-      <span class="marquee-item">◆ <b>Bonus:</b> Free 45-Min Practitioner Readiness Call Invite</span>
+  <!-- SECTION: PROOF RIGHT AFTER HERO -->
+  <section id="results" class="proof-top">
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:22px">
+        <span class="kicker">Shared in our practitioner group</span>
+        <h2>Real programs, built and priced by our practitioners</h2>
+      </div>
+      <div class="pt-row">
+        <figure class="pt-card"><img src="assets/proof-sheetal.jpg?v=20261204" alt="Pause Within, a 6-week program one-pager made in Signature Studio" width="720" height="675" loading="eager" decoding="async">
+          <figcaption><span class="pt-price">6 weeks · ₹33,000</span><b>Pause Within</b><span class="pt-who">Sheetal S. · NQH™ practitioner · made in Signature Studio™</span></figcaption></figure>
+        <figure class="pt-card dark"><img src="assets/proof-krishna.jpg?v=20261204" alt="Beyond The Armour, a 9-week signature method card" width="674" height="428" loading="eager" decoding="async">
+          <figcaption><span class="pt-price">9 weeks · ₹33,000</span><b>Beyond The Armour</b><span class="pt-quote">"One word for how it felt to put a price on my programme: liberating."</span><span class="pt-who">Krishna M. · NQH™ practitioner</span></figcaption></figure>
+        <figure class="pt-card"><img src="assets/proof-anusha.jpg?v=20261204" alt="The P.E.A.C.E. Net Worth Method, an 8-week program" width="720" height="764" loading="eager" decoding="async">
+          <figcaption><span class="pt-price">8 weeks · ₹36,000</span><b>The P.E.A.C.E. Net Worth Method</b><span class="pt-who">Anusha · practitioner we mentor</span></figcaption></figure>
+      </div>
+      <div class="signed-row"><span class="sr-lbl">Signed with clients:</span><a href="#wins">Shamta · ₹33,000 package</a><a href="#wins">Sukanya · ₹30,000, 12 weeks</a><a href="#wins">Shilpaa · ₹37,500, 12 sessions</a></div>
+      <p class="pt-note">Fees are set by each practitioner. Results vary with niche, experience and follow-through.</p>
     </div>
-  </div>
+  </section>
 
   <!-- SECTION: WHY HEALING PRACTICES STALL + WHATSAPP RELAPSE SIMULATION -->
   <section id="why-stall">
@@ -1135,6 +1171,8 @@ footer{padding-bottom:96px}
           </div>
         </div>
       </div>
+
+      <div class="cost-line"><b>What it costs you:</b> about 67 sessions a month to reach ₹1 lakh at ₹1,500 each, and clients who drift away before Week 4.</div>
 
       <img class="sketch" src="assets/diagram-1.webp" alt="Your program starts where the first session ends: First Session to The Bridge to Signature Program">
     </div>
@@ -1209,6 +1247,11 @@ footer{padding-bottom:96px}
         <h2>Most kits fix your marketing. This one starts with your sessions, and puts AI to work on them.</h2>
         <p style="color:var(--muted)">Funnels and scripts only work when your sessions hold up for 6 to 12 weeks. Signature Studio™ checks that first.</p>
       </div>
+      <div class="shot-row">
+        <figure><img src="assets/studio-lens.jpg?v=20261204" alt="Layer Lens: Mind, Emotion and Energy across 12 weeks" width="720" height="252" loading="lazy"><figcaption>Layer Lens™: which weeks actually work on Mind, Emotion and Energy</figcaption></figure>
+        <figure><img src="assets/studio-score.jpg?v=20261204" alt="Signature Depth Score card showing 39 out of 100" width="796" height="700" loading="lazy"><figcaption>Signature Depth Score: the exact gaps, out of 100</figcaption></figure>
+      </div>
+      <p class="shot-note">Real Signature Studio™ screens, filled with Ritu's example (made up, for learning).</p>
       <div class="ai-grid">
         <div class="ai-card"><div class="k">Station 4 · Built-in check</div><h3>Signature Depth Score</h3><p>Checks every week of your program and scores how deep your method goes, out of 100, with the exact gaps.</p></div>
         <div class="ai-card"><div class="k"><span class="ai-tag">AI</span>AI Supervisor Review</div><h3>A strict second opinion on your program</h3><p>AI reviews your program like a senior supervisor and names your three biggest gaps.</p></div>
@@ -1226,7 +1269,7 @@ footer{padding-bottom:96px}
         </tbody>
       </table>
       <div class="mid-cta"><a class="btn" href="#checkout" data-checkout><span>Get the AI Studio + Kit · ₹499 →</span><small>Works with free ChatGPT, Claude or Gemini</small></a></div>
-      <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:12px">Works with free ChatGPT, Claude or Gemini. It supports your planning and does not diagnose clients.</p>
+      <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:12px">It supports your planning and does not diagnose clients.</p>
     </div>
   </section>
 
@@ -1286,6 +1329,7 @@ footer{padding-bottom:96px}
       <div class="tour-panel" id="tourPanel">
         <h3 id="tourHead" style="color:var(--gold-bright)">Station 1 · Build Your One-Line Answer &amp; Instagram Bio</h3>
         <p id="tourBody" style="color:#E9D8FD;margin:6px 0 0">Inside Station 1, you enter who you help and the result they want, and the Studio builds your modality-free one-line answer and IG bio.</p>
+        <img id="tourImg" class="tour-img" src="assets/studio-oneline.jpg?v=20261204" alt="Station 1 one-line answer from Ritu's example" loading="lazy">
       </div>
       <div class="mid-cta"><a class="btn gold" href="#checkout" data-checkout><span>Run My Practice Through Layer Lens™ · ₹499 →</span><small style="color:#FFFBEB">Instant access to all 8 Studio stations</small></a></div>
     </div>
@@ -1348,6 +1392,11 @@ footer{padding-bottom:96px}
         <h2>5 Short Modules. 5 Clear Decisions. 21 Visual Playbook Diagrams.</h2>
         <p style="color:var(--muted)">Each module takes 20 to 30 minutes, starts with a short video from Pankaj and links to a Studio station:</p>
       </div>
+      <ol class="steps3">
+        <li><b>Unlock</b><span>Instant access in the Miindtraa Academy app. 2 minutes.</span></li>
+        <li><b>Decide</b><span>5 short modules, one decision each. About 2 hours.</span></li>
+        <li><b>Use it this week</b><span>Send your One-Pager and say your price to your next client.</span></li>
+      </ol>
 
       <img class="sketch" src="assets/diagram-3.webp" alt="Five decisions. One practice plan. Sketchnote overview">
 
@@ -1485,9 +1534,9 @@ footer{padding-bottom:96px}
       </div>
 
       <div class="founders-photo-row" aria-label="Meet the Miindtraa founders">
-        <figure><img src="assets/founders_together.jpg" alt="Dr. Amaey A. Parekh and Pankaj S. Nikam together at Miindtraa" width="850" height="843" loading="lazy"><figcaption>Pankaj S. Nikam &amp; Dr. Amaey A. Parekh · Co-creators of NQH™</figcaption></figure>
-        <figure><img src="https://tagmango.com/staticassets/-pankaj-gold-f3e8ae85969ab64d3f54b33439508ab4.jpeg" alt="Pankaj S. Nikam" width="1080" height="1350" loading="lazy"><figcaption>Pankaj S. Nikam · Program guide</figcaption></figure>
-        <figure><img src="https://tagmango.com/staticassets/-amaey-gold-dc840fbdd2a2e60ab56480b8d1cd5359.jpeg" alt="Dr. Amaey A. Parekh" width="1080" height="1350" loading="lazy"><figcaption>Dr. Amaey A. Parekh · Co-founder</figcaption></figure>
+        <figure><img src="assets/founders_together.jpg" alt="Dr. Amaey A. Parekh and Pankaj S. Nikam together at Miindtraa" width="850" height="843" loading="eager" decoding="async"><figcaption>Pankaj S. Nikam &amp; Dr. Amaey A. Parekh · Co-creators of NQH™</figcaption></figure>
+        <figure><img src="https://tagmango.com/staticassets/-pankaj-gold-f3e8ae85969ab64d3f54b33439508ab4.jpeg" alt="Pankaj S. Nikam" width="1080" height="1350" loading="eager" decoding="async"><figcaption>Pankaj S. Nikam · Program guide</figcaption></figure>
+        <figure><img src="https://tagmango.com/staticassets/-amaey-gold-dc840fbdd2a2e60ab56480b8d1cd5359.jpeg" alt="Dr. Amaey A. Parekh" width="1080" height="1350" loading="eager" decoding="async"><figcaption>Dr. Amaey A. Parekh · Co-founder</figcaption></figure>
       </div>
 
       <!-- Founders Authority Card -->
@@ -1658,7 +1707,20 @@ footer{padding-bottom:96px}
         <summary>How does this connect to the 120-Day NQH™ Healer Accelerator?</summary>
         <p>It is a self-paced first draft of Phase 2 of our 120-day NQH™ Healer Accelerator. You keep everything you build, whether you join or not.</p>
       </details>
+      <details>
+        <summary>Is it live or self-paced? Can I do it on my phone?</summary>
+        <p>Self-paced. Pankaj's videos are recorded, and the modules and Signature Studio™ work on a phone or a laptop, whenever it suits you.</p>
+      </details>
+      <details>
+        <summary>How do I get access after I pay?</summary>
+        <p>Your login for the Miindtraa Academy app comes right after payment. Open the Start Here lesson: it has the videos, the templates and your Signature Studio™ access.</p>
+      </details>
+      <details>
+        <summary>What if it does not help me?</summary>
+        <p>Use the 7-Day Clarity Guarantee. If you finish the modules and do not have your two offers, email support@miindtraa.com within 7 days of purchase for a full ₹499 refund.</p>
+      </details>
     </div>
+    <div class="wrap final-head"><h2>Give it one afternoon. Leave with a Signature Program you can offer this week.</h2></div>
     <div class="wrap mid-cta"><a class="btn" href="#checkout" data-checkout><span>Get From Sessions to Signature™ · ₹499 →</span><small>About 2 hours · Instant access · ★★★★★ 5.0 from 145 Google reviews</small></a></div>
   </section>
 </main>
@@ -1804,11 +1866,13 @@ footer{padding-bottom:96px}
   var TOURS = [
     {
       head: 'Station 1 · Build Your One-Line Answer & Instagram Bio',
-      body: 'Inside Station 1, you enter who you help and the result they want, and the Studio builds your modality-free one-line answer and IG bio.'
+      body: 'Inside Station 1, you enter who you help and the result they want, and the Studio builds your modality-free one-line answer and IG bio.',
+      img: 'assets/studio-oneline.jpg?v=20261204'
     },
     {
       head: 'Station 5 · Design Your Visual Signature Method Card',
-      body: 'Group your weeks into 3 to 5 stages and name your method. Station 5 turns it into a Signature Method Card.'
+      body: 'Group your weeks into 3 to 5 stages and name your method. Station 5 turns it into a Signature Method Card.',
+      img: 'assets/studio-method.jpg?v=20261204'
     },
     {
       head: 'Station 6 · Practise Saying Your Price With an AI Client',
@@ -1816,7 +1880,8 @@ footer{padding-bottom:96px}
     },
     {
       head: 'Station 8 · Download Your White-Label Client One-Pager PDF',
-      body: 'Station 8 turns your program into a clean A4 PDF with only your name on it, ready to send on WhatsApp.'
+      body: 'Station 8 turns your program into a clean A4 PDF with only your name on it, ready to send on WhatsApp.',
+      img: 'assets/studio-onepager.jpg?v=20261204'
     }
   ];
   var tTabs = document.querySelectorAll('[data-tour]');
@@ -1826,6 +1891,8 @@ footer{padding-bottom:96px}
       var t = TOURS[idx] || TOURS[0];
       document.getElementById('tourHead').textContent = t.head;
       document.getElementById('tourBody').textContent = t.body;
+      var ti = document.getElementById('tourImg');
+      if (ti) { if (t.img) { ti.src = t.img; ti.style.display = ''; } else { ti.style.display = 'none'; } }
       for(var j=0;j<tTabs.length;j++) tTabs[j].classList.toggle('on', j===idx);
     });
   }
