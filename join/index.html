@@ -1024,6 +1024,14 @@ figure img[src*="founders_together"],figure img[src*="-gold-"]{background:#EFE8F
   .steps3{grid-template-columns:1fr}
 }
 </style>
+<!-- Meta Pixel (Miindtraa dataset). D1 uses its own custom events so it never mixes with D3 Lead/Purchase/Schedule. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','25705839289113221');
+fbq('track','PageView');
+fbq('trackCustom','S2S_ViewPage',{content_name:'Sessions to Signature',door:'d1'});
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-checkout]');if(!a)return;try{if(sessionStorage.getItem('s2s_ic'))return;sessionStorage.setItem('s2s_ic','1')}catch(x){}fbq('trackCustom','S2S_CheckoutClick',{content_name:'Sessions to Signature',door:'d1',value:499,currency:'INR'});},true);
+</script>
 </head>
 <body>
 
