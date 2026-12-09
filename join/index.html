@@ -1030,7 +1030,7 @@ figure img[src*="founders_together"],figure img[src*="-gold-"]{background:#EFE8F
 fbq('init','25705839289113221');
 fbq('track','PageView');
 fbq('trackCustom','S2S_ViewPage',{content_name:'Sessions to Signature',door:'d1'});
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-checkout]');if(!a)return;try{if(sessionStorage.getItem('s2s_ic'))return;sessionStorage.setItem('s2s_ic','1')}catch(x){}fbq('trackCustom','S2S_CheckoutClick',{content_name:'Sessions to Signature',door:'d1',value:499,currency:'INR'});},true);
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-checkout]');if(!a)return;try{if(sessionStorage.getItem('s2s_ic'))return;sessionStorage.setItem('s2s_ic','1')}catch(x){}fbq('trackCustom','S2S_CheckoutClick',{content_name:'Sessions to Signature',door:'d1',value:499,currency:'INR'});var u=a.getAttribute('href')||'';if(/^https?:/.test(u)&&!ev.metaKey&&!ev.ctrlKey){ev.preventDefault();var tgt=a.getAttribute('target');setTimeout(function(){if(tgt==='_top'){try{window.top.location.href=u;return}catch(x){}}location.href=u;},350);}},true);
 </script>
 </head>
 <body>
