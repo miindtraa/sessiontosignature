@@ -1075,12 +1075,9 @@ figure img[src*="founders_together"],figure img[src*="-gold-"]{background:#EFE8F
       </div>
       <div class="hero-video">
         <div class="hv-label" id="hvLabel">4-minute walkthrough · Watch before you buy</div>
-        <div class="hv-frame" id="heroVideo" role="button" tabindex="0" aria-label="Play the Sessions to Signature walkthrough">
-          <!-- Pankaj walkthrough video (youtu.be/k2kzO0NPmkI, 3:44): ID set in HERO_VIDEO_ID in the script at the bottom of this page -->
-          <div class="hv-split"><div><b>67</b><span>loose sessions / month</span></div><em>vs</em><div><b>4</b><span>Signature clients / month</span></div></div>
-          <div class="hv-note">Illustrative example: both add up to about ₹1,00,000 a month</div>
-          <div class="hv-play" aria-hidden="true">▶</div>
-          <div class="hv-cap" id="hvCap">"See inside Signature Studio™ in under 4 minutes" · Pankaj S. Nikam</div>
+        <div class="hv-frame playing" id="heroVideo">
+          <!-- Pankaj walkthrough video (youtu.be/k2kzO0NPmkI, 3:44). Shown as the YouTube player directly so one tap plays it. -->
+          <iframe src="https://www.youtube-nocookie.com/embed/k2kzO0NPmkI?rel=0&modestbranding=1&playsinline=1" title="Sessions to Signature: walkthrough of your 2-Offer System" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
         <p class="hv-micro">No marketing fluff. See the exact 2-offer plan and AI session check you will build today.</p>
       </div>
@@ -1939,27 +1936,6 @@ figure img[src*="founders_together"],figure img[src*="-gold-"]{background:#EFE8F
     i=(i+1)%EX.length; el.style.opacity=0;
     setTimeout(function(){var e=EX[i];el.innerHTML='<span class="who">'+e.w+'</span> <span class="o">'+e.a+'</span> + <span class="o2">'+e.b+'</span>';el.style.opacity=1;},300);
   },3200);
-})();
-</script>
-<script>
-/* Hero walkthrough video: Pankaj's walkthrough of the 2-Offer System (youtu.be/k2kzO0NPmkI, 3:44). */
-(function(){
-  var HERO_VIDEO_ID='k2kzO0NPmkI';
-  var f=document.getElementById('heroVideo'); if(!f) return;
-  if(!HERO_VIDEO_ID){
-    document.getElementById('hvLabel').textContent='Walkthrough · See inside before you buy';
-    document.getElementById('hvCap').textContent='See inside Signature Studio™ · Pankaj S. Nikam';
-  }
-  function go(){
-    if(HERO_VIDEO_ID){
-      f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+HERO_VIDEO_ID+'?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="Sessions to Signature: walkthrough of your 2-Offer System" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
-      f.classList.add('playing'); f.style.cursor='default'; f.onclick=null;
-    } else {
-      var t=document.getElementById('studio-demo'); if(t) t.scrollIntoView({behavior:'smooth'});
-    }
-  }
-  f.addEventListener('click',go);
-  f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
 })();
 </script>
 </body>
