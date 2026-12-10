@@ -1000,9 +1000,10 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
   }
   var COURSE_URL='https://academy.miindtraa.com/v2/courses';
   var STUDIO_URL='https://miindtraa.github.io/sessiontosignature/';
+  var WHATSAPP_GROUP_URL='https://chat.whatsapp.com/KyYTbeSKqz47tL2N50vQT1?s=cl&p=a&iam=2'; // S2S buyers' WhatsApp group
   var cont=document.getElementById('continueLink');
   if(cont){
-    if(src==='purchase'||/[?&]welcome=1/.test(q)){cont.href=COURSE_URL;cont.textContent='No, let me continue to my kit →';}
+    if(src==='purchase'||/[?&]welcome=1/.test(q)){cont.href=WHATSAPP_GROUP_URL;cont.target='_blank';cont.rel='noopener';cont.textContent='No, I want to continue to WhatsApp →';}
     else if(src.indexOf('studio')===0){cont.href=STUDIO_URL;cont.textContent='No, let me continue in my Signature Studio →';}
     else {cont.href=COURSE_URL;cont.textContent='No, let me continue with my kit →';}
   }
