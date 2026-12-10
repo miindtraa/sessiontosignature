@@ -638,8 +638,10 @@ footer { padding: 30px 0 46px; color: var(--muted); font-size: 12.5px; text-alig
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','25705839289113221');
 fbq('track','PageView');
-(function(){var q=location.search||'';if(!/[?&]from=purchase\b/.test(q))return;var k='s2s_purchase_fired';try{if(localStorage.getItem(k))return;localStorage.setItem(k,String(Date.now()))}catch(x){}
-fbq('trackCustom','S2S_Purchase',{content_name:'Sessions to Signature',door:'d1',value:499,currency:'INR'},{eventID:'s2s-'+Date.now()+'-'+Math.random().toString(36).slice(2,8)});})();
+/* S2S_Purchase (the D1 campaign's conversion) is now sent server-side from Pabbly on every paid TagMango order (event_id s2s_order_ + TagMango order id),
+   so buyers who never reach this page still count. This page only records that a buyer landed here, under its own name, so nobody counts twice. */
+(function(){var q=location.search||'';if(!/[?&]from=purchase\b/.test(q))return;var k='s2s_thankyou_fired';try{if(localStorage.getItem(k))return;localStorage.setItem(k,String(Date.now()))}catch(x){}
+fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:'d1'});})();
 </script>
 </head>
 <body>
