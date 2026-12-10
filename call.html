@@ -631,6 +631,15 @@ footer { padding: 30px 0 46px; color: var(--muted); font-size: 12.5px; text-alig
   .stats strong { font-size: 21px; }
   .st-left span { display: none; }
 }
+/* Kit bonus ticket + booking window (urgency comes only from the real TidyCal limits) */
+.bonus-ticket{position:relative;margin:26px 0 8px;background:linear-gradient(135deg,#FFF8E6 0%,#F9EED7 100%);border:2px dashed var(--gold);border-radius:16px;padding:20px 20px 16px;text-align:left}
+.bonus-ticket .bt-tag{position:absolute;top:-13px;left:18px;background:var(--pink);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:4px 12px;border-radius:999px;box-shadow:0 4px 10px rgba(190,59,98,.25)}
+.bonus-ticket h3{margin:2px 0 6px;color:var(--indigo);font-size:20px}
+.bonus-ticket p{margin:0;font-size:15px;color:#463E52}
+.bonus-ticket .bt-now{display:block;margin-top:12px;background:var(--good-bg);color:var(--good);font-weight:800;font-size:14px;padding:8px 12px;border-radius:10px}
+.window-box{margin:16px 0 6px;background:#fff;border:1.5px solid #F0C9D5;border-left:5px solid var(--pink);border-radius:12px;padding:12px 16px;text-align:left;font-size:14.5px;color:#463E52}
+.window-box .wb-head{display:block;color:var(--pink);font-size:12px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;margin-bottom:3px}
+.window-box .wb-dates{font-weight:800;color:var(--indigo)}
 @media(max-width:560px){.sticky-bar .st-left span{display:none}.sticky-bar .st-left strong{font-size:13px;line-height:1.3;display:block}.sticky-cta{font-size:14px;padding:10px 14px}}
 </style>
 <!-- Meta Pixel (Miindtraa dataset). D1 uses its own custom events so it never mixes with D3 Lead/Purchase/Schedule. -->
@@ -660,14 +669,14 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
 <!-- POST-PURCHASE CONFIRMATION BANNER (?welcome=1) -->
 <div class="welcome" id="welcome">
   <div class="wrap">
-    <div>✓ <b>Payment received!</b> Your <b>From Sessions to Signature™</b> kit is ready in your Miindtraa Academy course (academy.miindtraa.com or the Miindtraa Academy app, same email you paid with). Before you open Module 1, read this note from Pankaj. Your kit is open now: <a href="https://academy.miindtraa.com/v2/courses" style="font-weight:700;text-decoration:underline;color:inherit">Open my kit →</a></div>
-    <span class="welcome-badge">Step 1 of 2 · Optional 1:1 Upgrade</span>
+    <div>✓ <b>Payment received!</b> Your <b>From Sessions to Signature™</b> kit is ready in your Miindtraa Academy course (academy.miindtraa.com or the Miindtraa Academy app, same email you paid with). It also unlocked a bonus: a free 45-minute Practitioner Readiness Call that you can book right now, before Module 1. Your kit is open either way: <a href="https://academy.miindtraa.com/v2/courses" style="font-weight:700;text-decoration:underline;color:inherit">Open my kit →</a></div>
+    <span class="welcome-badge">🎁 Kit Bonus Unlocked</span>
   </div>
 </div>
 
 <!-- DYNAMIC CONTEXT RIBBON -->
 <div class="context-bar" id="contextBar">
-  🔓 Unlocked with your <b>From Sessions to Signature™</b> membership: 1 Free 45-Minute Practitioner Readiness Call
+  🎁 Kit bonus unlocked: 1 free 45-minute Practitioner Readiness Call. Book it today, no need to finish the kit first.
 </div>
 
 <main>
@@ -677,7 +686,7 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
       <div class="kicker">A Personal Invitation From Pankaj S. Nikam</div>
       <h1>You can build this alone.<br><span class="grad">Or you can build it with me and Dr. Amaey.</span></h1>
       <p class="lead">Your kit shows you <b>what</b> to build: your one line, your paid first session, your signature program, and the numbers behind it. What a self-paced kit cannot do is sit beside you while you choose between two client groups, price your offer without flinching, and fill every week of your program with a method you trust.</p>
-      <p>That part I do with healers, therapists, and coaches every week. So before you dive in alone, here is an open invitation: a free <b>45-Minute Practitioner Readiness Call</b> with our team, reserved exclusively for kit members.</p>
+      <p>That part I do with healers, therapists, and coaches every week. So your kit comes with a bonus: a free <b>45-Minute Practitioner Readiness Call</b> with our team, only for kit members. Book it now, while your practice is fresh in your mind. You do not have to finish the kit first.</p>
 
       <!-- YOUTUBE VIDEO CONTAINER (Auto-displays when VIDEO_ID is set) -->
       <div class="video" id="video"></div>
@@ -691,7 +700,7 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
             <h3 style="color:#fff;margin-top:2px">Your Practice, Your Layer Lens™ &amp; Your Next 120 Days</h3>
           </div>
         </div>
-        <p style="color:#E9D8FD;font-size:15px;margin:0">You do not need to finish all 5 modules before booking. Bring whatever you have, even a half-filled plan or two niches you are torn between.</p>
+        <p style="color:#E9D8FD;font-size:15px;margin:0">Book it today. You do not need to finish all 5 modules, or even open Module 1. Bring whatever you have, even a half-filled plan or two niches you are torn between.</p>
         <div class="fb-grid">
           <div class="fb-pill"><b>1. Niche &amp; Offer Audit</b>We settle your best-fit client &amp; paid first session</div>
           <div class="fb-pill"><b>2. Layer Lens™ &amp; Depth Score Reading</b>We go through your score and where your weekly method thins out</div>
@@ -699,10 +708,22 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
         </div>
       </div>
 
+      <div class="bonus-ticket">
+        <span class="bt-tag">🎁 Kit Member Bonus</span>
+        <h3>Free 45-Minute Practitioner Readiness Call</h3>
+        <p>Included with your From Sessions to Signature™ kit. This calendar is open only to kit members.</p>
+        <span class="bt-now">✓ You can book it now. No need to finish the kit, or any module, first.</span>
+      </div>
+
       <a class="btn" href="#" data-book>
-        Book My Free Practitioner Readiness Call →
-        <small>Free for From Sessions to Signature™ members · 45 minutes on Zoom</small>
+        Claim My Free Readiness Call Now →
+        <small>Your kit bonus · 45 minutes on Zoom · Book now, finish the kit later</small>
       </a>
+
+      <div class="window-box">
+        <span class="wb-head">Why book today</span>
+        This calendar opens only 5 days ahead, takes one practitioner per slot and needs 24 hours' notice. Open right now: <span class="wb-dates" id="winDates">the next 5 days</span>. Once a slot is taken it is gone, and new days open one at a time.
+      </div>
       <p class="sub">A short 5 to 10 minute fit check from our team comes first, so the main 45-minute call is tailored to your practice. On the booking form, share what your Layer Lens™ showed (or where you are unsure) so we can prepare.</p>
     </div>
   </section>
@@ -929,8 +950,8 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
     <div class="wrap">
       <div class="kicker">Before You Book</div>
       <h2>Questions kit members ask</h2>
-      <details open><summary>Is the Readiness Call really free?</summary><p>Yes, 100% free for <b>From Sessions to Signature™</b> kit members. It is a conversation about your practice, not a high-pressure pitch. If the 120-day Accelerator is a strong fit, we walk through the structure and fees on the call. If not, you leave with clear next steps for your plan.</p></details>
-      <details><summary>Should I finish all 5 modules before booking?</summary><p>No. Many members book right after purchase or right after Station 4 (once their Layer Lens™ reveals their open weeks). Book your slot now while momentum is high and bring whatever you have.</p></details>
+      <details open><summary>Is the Readiness Call really free?</summary><p>Yes. It is your kit bonus, 100% free for <b>From Sessions to Signature™</b> kit members. It is a conversation about your practice, not a high-pressure pitch. If the 120-day Accelerator is a strong fit, we walk through the structure and fees on the call. If not, you leave with clear next steps for your plan.</p></details>
+      <details><summary>Should I finish all 5 modules before booking?</summary><p>No. Book it today, even before you open Module 1. Many members book right after purchase. Bring whatever you have, and if you reach Station 4 before your call, bring your Layer Lens™ too. The calendar opens only 5 days ahead, so booking now gives you the most slots to choose from.</p></details>
       <details><summary>Who will I speak with?</summary><p>First, a brief 5 to 10 minute call with our practitioner team to understand your current modalities and check fit. Then your 45-minute Readiness Call on Zoom with our senior practitioner team, led by Pankaj.</p></details>
       <details><summary>What does the NQH™ Healer Accelerator cost?</summary><p>Program fees, EMI/payment options, and cohort dates are shared transparently on the call once we both know the 120-day curriculum is the right fit for your practice.</p></details>
       <details><summary>I already have 5+ certifications. Why would I need NQH™?</summary><p>NQH™ is not "Modality #6." It is a 4-pillar system that holds the skills you already have inside one structure, taking each client through Remember, Release, Rewire and Reclaim, so you can fill all 12 weeks of a signature program with confidence and say your price without apologising.</p></details>
@@ -944,8 +965,8 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
       <h2>Let's look at your practice together</h2>
       <p style="max-width:620px;margin:0 auto 18px;color:#463E52">You do not have to figure out your niche, your 12-week method, and your pricing alone. Book your call, bring your Layer Lens™, and let's map out what your next 120 days could look like.</p>
       <a class="btn" href="#" data-book style="max-width:520px;margin:18px auto 10px">
-        Book My Practitioner Readiness Call →
-        <small>Free for kit members · 45 minutes on Zoom</small>
+        Claim My Free Readiness Call Now →
+        <small>Your kit bonus · 45 minutes on Zoom · No need to finish the kit first</small>
       </a>
       <div>
         <a class="no-thanks" href="https://academy.miindtraa.com/v2/courses" id="continueLink">No, let me continue to my kit →</a>
@@ -966,10 +987,10 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
 <div class="sticky-bar">
   <div class="wrap">
     <div class="st-left">
-      <strong>Free 45-Min Practitioner Readiness Call</strong>
-      <span>Exclusively for From Sessions to Signature™ Kit Members · Zoom</span>
+      <strong>🎁 Kit Bonus: Free 45-Min Readiness Call</strong>
+      <span>Book now, no need to finish the kit · Calendar opens only 5 days ahead</span>
     </div>
-    <a class="sticky-cta" href="#" data-book>Book My Free Slot →</a>
+    <a class="sticky-cta" href="#" data-book>Claim My Free Slot →</a>
   </div>
 </div>
 
@@ -1013,10 +1034,20 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
     v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+VIDEO_ID+'?rel=0&modestbranding=1&playsinline=1" title="Sessions to Signature: Welcome and Practitioner Readiness Call" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
   }
 
+  // Booking window: TidyCal kit calendar opens 5 days ahead with 24 hours' notice
+  var wd=document.getElementById('winDates');
+  if(wd){
+    try{
+      var f={weekday:'short',day:'numeric',month:'short',timeZone:'Asia/Kolkata'};
+      var a=new Date(Date.now()+864e5), b=new Date(Date.now()+5*864e5);
+      wd.textContent=a.toLocaleDateString('en-IN',f)+' to '+b.toLocaleDateString('en-IN',f);
+    }catch(e){}
+  }
+
   // Contextualize top bar based on ?from= parameter
   var ctxEl = document.getElementById('contextBar');
   var CTX_MAP = {
-    'purchase': '🎉 Order confirmed. Before you open Module 1, read Pankaj\'s note. Your free 45-minute Readiness Call is optional, and your kit is already open.',
+    'purchase': '⏳ Bonus call slots open only 5 days ahead, one practitioner per slot. Book yours today, no need to finish the kit first.',
     'studio-s4': '🔍 Coming from Station 4 (Layer Lens™)? Bring your Mind, Emotion and Energy bars to this call.',
     'kit-m3-lens': '🔍 Coming from Module 3 (Layer Lens™)? We will read your open weeks and layer gaps together on this call.',
     'kit-m3-price': '💡 Coming from Module 3 (Pricing)? We will work through your ₹25,000+ pricing hesitation together on this call.',
