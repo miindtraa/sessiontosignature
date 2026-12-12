@@ -722,7 +722,7 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
 
       <div class="window-box">
         <span class="wb-head">Why book today</span>
-        This calendar opens only 5 days ahead, takes one practitioner per slot and needs 24 hours' notice. Open right now: <span class="wb-dates" id="winDates">the next 5 days</span>. Once a slot is taken it is gone, and new days open one at a time.
+        This calendar opens only 5 days ahead, takes one practitioner per slot and needs 24 hours' notice. Once a slot is taken it is gone, and new days open one at a time.
       </div>
       <p class="sub">A short 5 to 10 minute fit check from our team comes first, so the main 45-minute call is tailored to your practice. On the booking form, share what your Layer Lens™ showed (or where you are unsure) so we can prepare.</p>
     </div>
@@ -1032,16 +1032,6 @@ fbq('trackCustom','S2S_ThankYouView',{content_name:'Sessions to Signature',door:
     var v=document.getElementById('video');
     v.style.display='block';
     v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+VIDEO_ID+'?rel=0&modestbranding=1&playsinline=1" title="Sessions to Signature: Welcome and Practitioner Readiness Call" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
-  }
-
-  // Booking window: TidyCal kit calendar opens 5 days ahead with 24 hours' notice
-  var wd=document.getElementById('winDates');
-  if(wd){
-    try{
-      var f={weekday:'short',day:'numeric',month:'short',timeZone:'Asia/Kolkata'};
-      var a=new Date(Date.now()+864e5), b=new Date(Date.now()+5*864e5);
-      wd.textContent=a.toLocaleDateString('en-IN',f)+' to '+b.toLocaleDateString('en-IN',f);
-    }catch(e){}
   }
 
   // Contextualize top bar based on ?from= parameter
