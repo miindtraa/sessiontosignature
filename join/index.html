@@ -7,7 +7,11 @@
 <meta name="description" content="Use AI to become the healer your clients stay with. From Sessions to Signature™ by Miindtraa: an AI practice studio that checks your sessions across Mind, Emotion and Energy, plus one Paid First Session and a ₹25,000+ Signature Program in about 2 hours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://i.ytimg.com">
+<!-- Fonts load without blocking first paint (speed fix 19 Dec 2026). Text shows in the fallback font first, then swaps. -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 <style>
 :root {
   --bg: #FBF8F2;
@@ -68,13 +72,10 @@ img.sketch {
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
 }
+/* pulseGlow now animates only transform + opacity on a ::after ring, so the phone's GPU handles it (speed fix 19 Dec 2026) */
 @keyframes pulseGlow {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(184, 130, 20, 0.45), 0 10px 28px rgba(74, 13, 128, 0.28); }
-  50% { box-shadow: 0 0 0 10px rgba(184, 130, 20, 0), 0 14px 34px rgba(74, 13, 128, 0.38); }
-}
-@keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
+  0%, 100% { opacity: .55; transform: scale(1); }
+  50% { opacity: 0; transform: scale(1.06, 1.25); }
 }
 @keyframes floatSlow {
   0%, 100% { transform: translateY(0px); }
@@ -321,11 +322,23 @@ img.sketch {
   font-size: 19px;
   padding: 18px 26px;
   border-radius: 16px;
-  animation: pulseGlow 3s infinite;
+  position: relative;
+  box-shadow: 0 10px 28px rgba(74, 13, 128, 0.28);
   transition: transform 0.15s, filter 0.15s;
   border: 1px solid rgba(243, 201, 105, 0.35);
   cursor: pointer;
 }
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  border: 3px solid rgba(184, 130, 20, 0.6);
+  pointer-events: none;
+  animation: pulseGlow 3s infinite;
+  will-change: transform, opacity;
+}
+@media (prefers-reduced-motion: reduce) { .btn::after { animation: none; opacity: 0; } }
 .btn:hover { filter: brightness(1.09); transform: translateY(-2px); }
 .btn small {
   display: block;
@@ -922,6 +935,10 @@ body{padding-bottom:84px}
 .hv-split span{display:block;line-height:1.3;margin-top:6px}
 .hv-play{flex-shrink:0}
 .hv-frame.playing{aspect-ratio:16/9;padding:0}
+.yt-facade{position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;border:0;background:#160B28;cursor:pointer;display:block}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block}
+.yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);transition:transform .15s;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4))}
+.yt-facade:hover .yt-play,.yt-facade:focus-visible .yt-play{transform:translate(-50%,-50%) scale(1.08)}
 @media(max-width:600px){
   .hv-frame{aspect-ratio:auto;padding:22px 14px 18px}
   .hv-split{gap:8px}
@@ -1076,7 +1093,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
       </a>
       <div class="hero-rating"><span class="stars">★★★★★</span><span><b>5.0</b> from <b>145</b> Google reviews</span><span><b>500+</b> practitioners trained</span><span><b>IPHM</b>-accredited training provider</span></div>
       <div class="hero-presenter" aria-label="Presented by Pankaj S. Nikam">
-        <img src="assets/pankaj_portrait.jpg" alt="Pankaj S. Nikam, creator of Sessions to Signature" width="68" height="68">
+        <img src="assets/pankaj_avatar.webp" alt="Pankaj S. Nikam, creator of Sessions to Signature" width="68" height="68" decoding="async">
         <p><b>Guided by Pankaj S. Nikam</b><br>Counselling psychologist · Co-creator of NQH™ with Dr. Amaey A. Parekh</p>
       </div>
       <div class="press-strip"><small>As featured in</small><img src="https://img.flexifunnels.com/images/40022/ANInews_20b54_493.jpeg" alt="ANI News" loading="eager"><img src="https://img.flexifunnels.com/images/40022/theprint_5kxnh_512.png" alt="ThePrint" loading="eager"><img src="https://img.flexifunnels.com/images/40022/dailyhunt_p1d94_322.jpeg" alt="Dailyhunt" loading="eager"><img src="https://img.flexifunnels.com/images/40022/GoogleNews_6jspv_577.jpeg" alt="Google News" loading="eager"></div>
@@ -1084,8 +1101,14 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
       <div class="hero-video">
         <div class="hv-label" id="hvLabel">4-minute walkthrough · Watch before you buy</div>
         <div class="hv-frame playing" id="heroVideo">
-          <!-- Pankaj walkthrough video (youtu.be/k2kzO0NPmkI, 3:44). Shown as the YouTube player directly so one tap plays it. -->
-          <iframe src="https://www.youtube-nocookie.com/embed/k2kzO0NPmkI?rel=0&modestbranding=1&playsinline=1" title="Sessions to Signature: walkthrough of your 2-Offer System" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <!-- Pankaj walkthrough video (youtu.be/k2kzO0NPmkI, 3:44). Speed fix 19 Dec 2026: a thumbnail shows first and the YouTube player loads only on tap, so phones skip the player's heavy scripts on first load. -->
+          <button type="button" class="yt-facade" id="ytFacade" data-yt="k2kzO0NPmkI" aria-label="Play the 4-minute walkthrough video">
+            <picture>
+              <source type="image/webp" srcset="https://i.ytimg.com/vi_webp/k2kzO0NPmkI/hqdefault.webp 480w, https://i.ytimg.com/vi_webp/k2kzO0NPmkI/sddefault.webp 640w, https://i.ytimg.com/vi_webp/k2kzO0NPmkI/maxresdefault.webp 1280w" sizes="(max-width:560px) 92vw, 520px">
+              <img src="https://i.ytimg.com/vi/k2kzO0NPmkI/sddefault.jpg" alt="" width="640" height="360" decoding="async">
+            </picture>
+            <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.3.3 34 .3 34 .3s-21.3 0-26.6 1.4c-2.9.8-5.1 3.1-5.9 6C.1 13 .1 24 .1 24s0 11 1.4 16.3c.8 2.9 3 5.2 5.9 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.6-1.4c2.9-.8 5.1-3.1 5.9-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#4A0D80"/><path d="M45 24 27 14v20z" fill="#F3C969"/></svg></span>
+          </button>
         </div>
         <p class="hv-micro">No marketing fluff. See the exact 2-offer plan and AI session check you will build today.</p>
       </div>
@@ -1103,11 +1126,11 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
         <h2>Real programs, built and priced by our practitioners</h2>
       </div>
       <div class="pt-row">
-        <figure class="pt-card"><img src="assets/proof-sheetal.jpg?v=20261204" alt="Pause Within, a 6-week program one-pager made in Signature Studio" width="720" height="675" loading="eager" decoding="async">
+        <figure class="pt-card"><img src="assets/proof-sheetal.webp" alt="Pause Within, a 6-week program one-pager made in Signature Studio" width="720" height="675" loading="lazy" decoding="async">
           <figcaption><span class="pt-price">6 weeks · ₹33,000</span><b>Pause Within</b><span class="pt-who">Sheetal S. · NQH™ practitioner</span></figcaption></figure>
-        <figure class="pt-card dark"><img src="assets/proof-krishna.jpg?v=20261204" alt="Beyond The Armour, a 9-week signature method card" width="674" height="428" loading="eager" decoding="async">
+        <figure class="pt-card dark"><img src="assets/proof-krishna.webp" alt="Beyond The Armour, a 9-week signature method card" width="674" height="428" loading="lazy" decoding="async">
           <figcaption><span class="pt-price">9 weeks · ₹33,000</span><b>Beyond The Armour</b><span class="pt-quote">"One word for how it felt to put a price on my programme: liberating."</span><span class="pt-who">Krishna M. · NQH™ practitioner</span></figcaption></figure>
-        <figure class="pt-card"><img src="assets/proof-anusha.jpg?v=20261204" alt="The P.E.A.C.E. Net Worth Method, an 8-week program" width="720" height="764" loading="eager" decoding="async">
+        <figure class="pt-card"><img src="assets/proof-anusha.webp" alt="The P.E.A.C.E. Net Worth Method, an 8-week program" width="720" height="764" loading="lazy" decoding="async">
           <figcaption><span class="pt-price">8 weeks · ₹36,000</span><b>The P.E.A.C.E. Net Worth Method</b><span class="pt-who">Anusha · practitioner we mentor</span></figcaption></figure>
       </div>
       <div class="signed-row"><span class="sr-lbl">Signed with clients:</span><a href="#wins">Shamta · ₹33,000 package</a><a href="#wins">Sukanya · ₹30,000, 12 weeks</a><a href="#wins">Shilpaa · ₹37,500, 12 sessions</a></div>
@@ -1174,7 +1197,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 
       <div class="cost-line"><b>What it costs you:</b> about 67 sessions a month to reach ₹1 lakh at ₹1,500 each, and clients who drift away before Week 4.</div>
 
-      <img class="sketch" src="assets/diagram-1.webp" alt="Your program starts where the first session ends: First Session to The Bridge to Signature Program">
+      <img class="sketch" src="assets/diagram-1.webp" width="880" height="491" loading="lazy" decoding="async" alt="Your program starts where the first session ends: First Session to The Bridge to Signature Program">
     </div>
   </section>
 
@@ -1375,7 +1398,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
         </div>
       </div>
 
-      <img class="sketch" src="assets/diagram-2.webp" alt="The Session Trap comparison sketchnote diagram">
+      <img class="sketch" src="assets/diagram-2.webp" width="880" height="491" loading="lazy" decoding="async" alt="The Session Trap comparison sketchnote diagram">
     </div>
   </section>
 
@@ -1393,7 +1416,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
         <li><b>Use it this week</b><span>Send your One-Pager and say your price to your next client.</span></li>
       </ol>
 
-      <img class="sketch" src="assets/diagram-3.webp" alt="Five decisions. One practice plan. Sketchnote overview">
+      <img class="sketch" src="assets/diagram-3.webp" width="880" height="491" loading="lazy" decoding="async" alt="Five decisions. One practice plan. Sketchnote overview">
 
       <div style="margin-top:24px">
         <div class="mod-card">
@@ -1402,7 +1425,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
             <span class="kicker">Module 01 · Who You Help</span>
             <h3>The One-Line Answer</h3>
             <p style="color:#463E52;margin:6px 0">Write a one-line answer to <i>"So, what do you do?"</i> that a stranger understands, without naming a modality.</p>
-            <img class="sketch" src="assets/diagram-4.webp" alt="One person. One problem. One result. Ritu example diagram">
+            <img class="sketch" src="assets/diagram-4.webp" width="880" height="491" loading="lazy" decoding="async" alt="One person. One problem. One result. Ritu example diagram">
             <div class="mod-pills">
               <span class="mpill">📋 Tool: The 5-Yes Person Check</span>
               <span class="mpill gold">⚡ Studio Station 1: 3 AI Line Variations + 150-Char IG Bio</span>
@@ -1431,7 +1454,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
             <span class="kicker">Module 03 · What They Continue Into</span>
             <h3>The Signature Program, Layer Lens™ &amp; Named Method</h3>
             <p style="color:#463E52;margin:6px 0">Map your 6, 9 or 12 weeks, run the Layer Lens™, name your method and set your price.</p>
-            <img class="sketch" src="assets/diagram-5.webp" alt="Why patterns come back in 3 weeks: the Mind, Emotion and Energy triad">
+            <img class="sketch" src="assets/diagram-5.webp" width="880" height="491" loading="lazy" decoding="async" alt="Why patterns come back in 3 weeks: the Mind, Emotion and Energy triad">
             <div class="mod-pills">
               <span class="mpill">📋 Tool: 12-Week Map &amp; Layer Lens™</span>
               <span class="mpill gold">⚡ Studio Stations 3–5: Visual Method Card + Program Sheet</span>
@@ -1529,9 +1552,9 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
       </div>
 
       <div class="founders-photo-row" aria-label="Meet the Miindtraa founders">
-        <figure><img src="assets/founders_together.jpg" alt="Dr. Amaey A. Parekh and Pankaj S. Nikam together at Miindtraa" width="850" height="843" loading="eager" decoding="async"><figcaption>Pankaj S. Nikam &amp; Dr. Amaey A. Parekh · Co-creators of NQH™</figcaption></figure>
-        <figure><img src="https://tagmango.com/staticassets/-pankaj-gold-f3e8ae85969ab64d3f54b33439508ab4.jpeg" alt="Pankaj S. Nikam" width="1080" height="1350" loading="eager" decoding="async"><figcaption>Pankaj S. Nikam · Program guide</figcaption></figure>
-        <figure><img src="https://tagmango.com/staticassets/-amaey-gold-dc840fbdd2a2e60ab56480b8d1cd5359.jpeg" alt="Dr. Amaey A. Parekh" width="1080" height="1350" loading="eager" decoding="async"><figcaption>Dr. Amaey A. Parekh · Co-founder</figcaption></figure>
+        <figure><img src="assets/founders_together.webp" alt="Dr. Amaey A. Parekh and Pankaj S. Nikam together at Miindtraa" width="720" height="714" loading="lazy" decoding="async"><figcaption>Pankaj S. Nikam &amp; Dr. Amaey A. Parekh · Co-creators of NQH™</figcaption></figure>
+        <figure><img src="https://tagmango.com/staticassets/-pankaj-gold-f3e8ae85969ab64d3f54b33439508ab4.jpeg" alt="Pankaj S. Nikam" width="1080" height="1350" loading="lazy" decoding="async"><figcaption>Pankaj S. Nikam · Program guide</figcaption></figure>
+        <figure><img src="https://tagmango.com/staticassets/-amaey-gold-dc840fbdd2a2e60ab56480b8d1cd5359.jpeg" alt="Dr. Amaey A. Parekh" width="1080" height="1350" loading="lazy" decoding="async"><figcaption>Dr. Amaey A. Parekh · Co-founder</figcaption></figure>
       </div>
 
       <!-- Founders Authority Card -->
@@ -1928,6 +1951,22 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 })();
 </script>
 
+<script>
+/* YouTube click-to-play (speed fix 19 Dec 2026) */
+(function(){
+  var f=document.getElementById('ytFacade'); if(!f) return;
+  f.addEventListener('click',function(){
+    var id=f.getAttribute('data-yt');
+    var ifr=document.createElement('iframe');
+    ifr.src='https://www.youtube-nocookie.com/embed/'+id+'?rel=0&modestbranding=1&playsinline=1&autoplay=1';
+    ifr.title='Sessions to Signature: walkthrough of your 2-Offer System';
+    ifr.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    ifr.allowFullscreen=true;
+    ifr.referrerPolicy='strict-origin-when-cross-origin';
+    f.replaceWith(ifr);
+  });
+})();
+</script>
 <script>
 (function(){
   var bar=document.querySelector('.sticky-bar'); if(!bar) return;
