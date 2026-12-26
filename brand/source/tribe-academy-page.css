@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700');
+#izdl p,#izdl span,#izdl div,#izdl a,#izdl li,#izdl strong,#izdl h4{font-family:'Plus Jakarta Sans',system-ui,sans-serif!important}
+#izdl p,#izdl span{font-style:normal!important}
+__SERIF__{font-family:Fraunces,Georgia,serif!important;font-weight:600!important;letter-spacing:-.015em!important}
+#izdl h1,#izdl h2,#izdl h3{font-family:Fraunces,Georgia,serif!important;font-weight:600!important;letter-spacing:-.015em!important;text-wrap:balance}
+#izdl h2 span,#izdl h3 span{font-family:inherit!important;font-weight:inherit!important}
+#izdl svg text{font-family:Fraunces,Georgia,serif!important;font-weight:600}
+__INK__{color:#2E2036!important}
+__BODY__{color:#4A403A!important}
+__EYE__{font-size:12.5px!important;letter-spacing:.13em!important}
+__GOLD__{color:#7A6420!important}
+__CHAMP__{color:#EBD08A!important}
+__TRACK__{letter-spacing:.1em!important}
+#izdl #iwkdt,#izdl #iwobzu,#izdl #ibvgoe{background:linear-gradient(120deg,#C6A640,#DCC36A 55%,#C6A640)!important;color:#2A1B33!important;box-shadow:0 8px 20px rgba(150,118,28,.22)!important;animation:none!important}
+#izdl #i8ywni,#izdl #ipqoax,#izdl #i3miwx,#izdl #ihoq9f{background:linear-gradient(120deg,#C6A640,#DCC36A 55%,#C6A640)!important;color:#2A1B33!important}
+#i0fi{padding-top:16px!important;padding-bottom:40px!important;background-color:#FCF7F0!important}
+#iz5ccl,#irh2ry,#iofjbf,#i22863{background-color:#F7EFE4!important}
+#izlgew,#i5jqc9,#iqo6ph,#is4g0j,#i7356u,#ij5ezm{background-color:#FCF7F0!important}
+#ivxx4z,#ia3bmj{background:radial-gradient(ellipse at 50% 0%,rgba(198,145,47,.16) 0,transparent 55%),#1F1126!important}
+#iqqad6,#iuft7,__BOOKS__{background:#1F1126!important}
+#ivrq{margin-bottom:22px!important;min-height:56px;flex-wrap:nowrap!important}
+#idpw{gap:11px!important}
+#iyuq{width:48px!important;height:auto!important;max-width:none!important;border-radius:0!important;background:none!important;border:0!important;box-shadow:none!important}
+#izdl #ieu9{font:700 20px/1 'Cormorant Garamond',Georgia,serif!important;letter-spacing:.15em!important;color:#4D275F!important;white-space:nowrap}
+#izdl #ieu9::after{content:'Morning Healing Tribe';display:block;margin-top:5px;font:500 12px/1.3 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:.01em;color:#7A6420}
+#izdl #i436g{height:42px!important;padding:0 20px!important;border:0!important;background:linear-gradient(120deg,#C6A640,#DCC36A 55%,#C6A640)!important;color:#2A1B33!important;font-size:14px!important;font-weight:700!important;letter-spacing:0!important;text-decoration:none!important;white-space:nowrap}
+#i2kze{display:none!important}
+#izdl #i5n72{font-size:48px!important;line-height:1.13!important;margin-top:12px!important}
+#izdl #iaeml{font-family:inherit!important;font-weight:600!important;font-size:inherit!important;letter-spacing:inherit!important;background:linear-gradient(100deg,#7A5A14 0%,#B98A2A 55%,#8F6D1C 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#i9jew{font-size:17px!important;line-height:1.6!important;margin-top:16px!important}
+#iu65t{gap:8px!important;margin-top:20px!important}
+#izdl #imbqi,#izdl #im8rp,#izdl #iamce{height:34px!important;padding:0 14px!important;font-size:13px!important;font-weight:600!important;letter-spacing:0!important;border:1px solid rgba(184,151,47,.38)!important;background:rgba(255,255,255,.72)!important}
+#i454l{margin-top:22px!important}
+#inoh3{margin-top:12px!important;color:#6A5A6E!important}
+#ie8o7,#ik833{border:2px solid #D9BE78!important;outline:0!important;box-shadow:0 16px 38px rgba(122,100,32,.17)!important}
+#iw38m,#i5qk5{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center top!important}
+#i6ps3m,#imyv1v,#i9qsgk,#iigr2e{object-fit:cover!important;object-position:center top!important}
+#iv44f{font-size:15px!important;font-weight:600!important}
+#iuspe{font-size:12px!important;font-weight:700!important;letter-spacing:.13em!important;color:#7A6420!important}
+#iuft7{margin-top:26px!important}
+#ijafl,#iyinj,#il3qo3,#i70iae{font-size:13px!important;font-weight:500!important;letter-spacing:0!important;text-transform:none!important;color:#E6DDE8!important}
+#izdl #isbr6x{width:150px!important;height:auto!important;border-radius:0!important;object-fit:contain!important}
+#izdl #iq7vhy{width:104px!important;height:auto!important;border:0!important;border-radius:0!important;object-fit:contain!important}
+@media(max-width:767px){#i0fi{padding-top:10px!important}
+#iyuq{width:40px!important}#izdl #ieu9{font-size:16px!important}#ivrq{margin-bottom:10px!important}#idpw{gap:9px!important}
+#izdl #i436g{height:38px!important;padding:0 14px!important;font-size:13px!important}
+#izdl #ivpmg{font-size:12px!important;letter-spacing:.09em!important}
+#izdl #i5n72{font-size:30px!important;margin-top:8px!important}
+#izdl h2{font-size:28px!important;line-height:1.2!important}
+#i9jew{font-size:15.5px!important;line-height:1.5!important;margin-top:12px!important}
+#i14ug{flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;gap:14px!important}
+#isazg{order:0;width:100%!important;max-width:none!important;flex:none!important}
+#i3k4i{order:1;display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%!important;flex:none!important}
+#ivpmg{order:0}#i5n72{order:1}#i9jew{order:2}#i454l{order:3;margin-top:16px!important}#iu65t{order:4;margin-top:16px!important}#inoh3{order:5}
+#iwkdt,#iwobzu,#ibvgoe{display:block!important;width:100%!important;text-align:center!important;padding-left:12px!important;padding-right:12px!important}
+#icwcw{display:flex!important;justify-content:center!important;width:100%!important;height:auto!important;margin:0!important}
+#idbi6{display:none!important}
+#ie8o7,#ik833{position:relative!important;inset:auto!important;width:106px!important;height:106px!important;animation:none!important;transform:none!important}
+#ik833{margin-left:-14px!important}
+#iv44f{margin-top:8px!important}}
