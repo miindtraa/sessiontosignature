@@ -60,3 +60,5 @@ __TRACK__{letter-spacing:.1em!important}
 #ie8o7,#ik833{position:relative!important;inset:auto!important;width:106px!important;height:106px!important;animation:none!important;transform:none!important}
 #ik833{margin-left:-14px!important}
 #iv44f{margin-top:8px!important}}
+@media(max-width:767px){#iuft7{flex-wrap:wrap!important}#i9ies,#ier3k,#i75lz,#i74mac{flex:1 1 45%!important;min-width:45%!important;padding:18px 8px!important}#iv44f{white-space:nowrap}}
+@media(max-width:374px){#izdl #i436g{padding:0 10px!important;font-size:12px!important}#idpw{gap:6px!important}#iyuq{width:34px!important}#iv44f{font-size:14px!important}}
