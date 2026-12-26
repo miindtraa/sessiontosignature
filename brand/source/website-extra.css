@@ -21,3 +21,8 @@ body h1,body h2,body h3,body h4,body h5,body h6{font-family:Fraunces,Georgia,ser
 .elementor-element-602db50,.elementor-element-80b5b6f,.elementor-element-853442d{background-color:#FCF7F0!important}
 a.eael-infobox-button{display:inline-block!important;padding:12px 24px!important}
 
+.elementor-widget-thim-ekits-button a{border-radius:999px!important;font-family:'Plus Jakarta Sans',Arial,sans-serif!important;font-weight:700!important}
+.elementor-element-ac0000c .elementor-button-text,.elementor-element-ac0001b .elementor-button-text,.elementor-element-ac00021 .elementor-button-text,.elementor-element-ac0002b .elementor-button-text,.elementor-element-ac00031 .elementor-button-text,.elementor-element-ac00037 .elementor-button-text,.elementor-element-ac0003d .elementor-button-text,.elementor-element-ac00043 .elementor-button-text,.elementor-element-ac00049 .elementor-button-text,.elementor-element-ac0004f .elementor-button-text,.elementor-element-ac00055 .elementor-button-text,.elementor-element-ac0005b .elementor-button-text,.elementor-element-ac00061 .elementor-button-text,.elementor-element-ac0006b .elementor-button-text,.elementor-element-ac00071 .elementor-button-text,.elementor-element-ac00077 .elementor-button-text{color:#4D275F!important}
+.elementor-17572 strong{color:#4D275F!important}
+.elementor-element-b26001b .elementor-button,.elementor-element-b26001c .elementor-button{border-color:#4D275F!important}
+@media(max-width:767px){a.eael-infobox-button{padding:12px 16px!important;font-size:15px!important}}
