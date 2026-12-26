@@ -13,3 +13,11 @@
 .elementor-element-35ad707 a,.elementor-element-0a1fce8 a,a.eael-infobox-button{font-family:'Plus Jakarta Sans',Arial,sans-serif!important;font-weight:700!important}
 .elementor-element-17fd5ef{background-color:#FCF7F0!important}
 .ff-btn-submit{background-color:#4D275F!important;border-radius:999px!important}
+body,body p,body li,body .infobox-content,body .eael-testimonial-text{font-family:'Plus Jakarta Sans',Arial,sans-serif!important}
+body h1,body h2,body h3,body h4,body h5,body h6{font-family:Fraunces,Georgia,serif!important;font-weight:600!important;letter-spacing:-.01em}
+.elementor-counter .elementor-counter-number-wrapper{font-size:clamp(32px,3.4vw,52px)!important}
+.elementor-counter .elementor-counter-title{font-family:'Plus Jakarta Sans',Arial,sans-serif!important;font-size:15px!important;font-weight:600!important;margin-top:8px}
+.elementor-element-60fe1a0 img,.elementor-element-e2da588 img{filter:saturate(.45) brightness(.85)}
+.elementor-element-602db50,.elementor-element-80b5b6f,.elementor-element-853442d{background-color:#FCF7F0!important}
+a.eael-infobox-button{display:inline-block!important;padding:12px 24px!important}
+
